@@ -1701,5 +1701,18 @@
     "submissionId": "2202209490",
     "timestamp": "1795471082",
     "path": "Medium/1477_Product_of_the_Last_K_Numbers.cpp"
+  },
+  {
+    "problemId": "2198",
+    "problemTitle": "Process Restricted Friend Requests",
+    "problemSlug": "process-restricted-friend-requests",
+    "difficulty": "Hard",
+    "language": "C++",
+    "extension": "cpp",
+    "runtime": "96 ms",
+    "memory": "26.1 MB",
+    "submissionId": "2205736343",
+    "timestamp": "1795948578",
+    "path": "Hard/2198_Process_Restricted_Friend_Requests.cpp"
   }
 ]
