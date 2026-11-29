@@ -1,6 +1,6 @@
 # LeetCode Solutions
 
-Total Solved: 131
+Total Solved: 132
 
 ## Easy
 
@@ -139,6 +139,7 @@ Total Solved: 131
 - Stone Game III ([C++](Hard/1522_Stone_Game_III.cpp))
 - Cherry Pickup II ([C++](Hard/1559_Cherry_Pickup_II.cpp))
 - Number of Ways to Reorder Array to Get Same BST ([C++](Hard/1692_Number_of_Ways_to_Reorder_Array_to_Get_Same_BST.cpp))
+- Process Restricted Friend Requests ([C++](Hard/2198_Process_Restricted_Friend_Requests.cpp))
 - Apply Operations on Array to Maximize Sum of Squares ([C++](Hard/3153_Apply_Operations_on_Array_to_Maximize_Sum_of_Squares.cpp))
 - Minimum Operations to Make Elements Within K Subarrays Equal ([C++](Hard/3717_Minimum_Operations_to_Make_Elements_Within_K_Subarrays_Equal.cpp))
 
@@ -148,7 +149,7 @@ Total Solved: 131
 |------------|--------|
 | Easy | 37 |
 | Medium | 83 |
-| Hard | 11 |
+| Hard | 12 |
 
 ---
 *README.md automatically updated by [LeetCelebrate](https://github.com/)*
