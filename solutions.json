@@ -1722,10 +1722,10 @@
     "difficulty": "Medium",
     "language": "C++",
     "extension": "cpp",
-    "runtime": "91 ms",
-    "memory": "131.7 MB",
-    "submissionId": "2206769219",
-    "timestamp": "1796078182",
+    "runtime": "13 ms",
+    "memory": "131.9 MB",
+    "submissionId": "2206770111",
+    "timestamp": "1796078431",
     "path": "Medium/1459_Apply_Discount_Every_n_Orders.cpp"
   }
 ]
