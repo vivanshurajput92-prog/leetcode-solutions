@@ -1714,5 +1714,18 @@
     "submissionId": "2205736343",
     "timestamp": "1795948578",
     "path": "Hard/2198_Process_Restricted_Friend_Requests.cpp"
+  },
+  {
+    "problemId": "1459",
+    "problemTitle": "Apply Discount Every n Orders",
+    "problemSlug": "apply-discount-every-n-orders",
+    "difficulty": "Medium",
+    "language": "C++",
+    "extension": "cpp",
+    "runtime": "91 ms",
+    "memory": "131.7 MB",
+    "submissionId": "2206769219",
+    "timestamp": "1796078182",
+    "path": "Medium/1459_Apply_Discount_Every_n_Orders.cpp"
   }
 ]
