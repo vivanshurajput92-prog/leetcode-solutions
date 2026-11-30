@@ -1,6 +1,6 @@
 # LeetCode Solutions
 
-Total Solved: 132
+Total Solved: 133
 
 ## Easy
 
@@ -86,6 +86,7 @@ Total Solved: 132
 - Minimum Add to Make Parentheses Valid ([C++](Medium/0957_Minimum_Add_to_Make_Parentheses_Valid.cpp))
 - Uncrossed Lines ([C++](Medium/1105_Uncrossed_Lines.cpp))
 - Number of Closed Islands ([C++](Medium/1380_Number_of_Closed_Islands.cpp))
+- Apply Discount Every n Orders ([C++](Medium/1459_Apply_Discount_Every_n_Orders.cpp))
 - Product of the Last K Numbers ([C++](Medium/1477_Product_of_the_Last_K_Numbers.cpp))
 - Cinema Seat Allocation ([C++](Medium/1487_Cinema_Seat_Allocation.cpp))
 - Build an Array With Stack Operations ([C++](Medium/1552_Build_an_Array_With_Stack_Operations.cpp))
@@ -148,7 +149,7 @@ Total Solved: 132
 | Difficulty | Count |
 |------------|--------|
 | Easy | 37 |
-| Medium | 83 |
+| Medium | 84 |
 | Hard | 12 |
 
 ---
