@@ -1727,5 +1727,18 @@
     "submissionId": "2206770111",
     "timestamp": "1796078431",
     "path": "Medium/1459_Apply_Discount_Every_n_Orders.cpp"
+  },
+  {
+    "problemId": "1308",
+    "problemTitle": "Smallest String With Swaps",
+    "problemSlug": "smallest-string-with-swaps",
+    "difficulty": "Medium",
+    "language": "C++",
+    "extension": "cpp",
+    "runtime": "84 ms",
+    "memory": "78.6 MB",
+    "submissionId": "2207984590",
+    "timestamp": "1796223234",
+    "path": "Medium/1308_Smallest_String_With_Swaps.cpp"
   }
 ]
