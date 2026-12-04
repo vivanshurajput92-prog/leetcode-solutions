@@ -1,6 +1,6 @@
 # LeetCode Solutions
 
-Total Solved: 134
+Total Solved: 135
 
 ## Easy
 
@@ -37,6 +37,7 @@ Total Solved: 134
 - Minimum Moves to Equal Array Elements III ([C++](Easy/4116_Minimum_Moves_to_Equal_Array_Elements_III.cpp))
 - Count Commas in Range ([C++](Easy/4245_Count_Commas_in_Range.cpp))
 - Construct Uniform Parity Array I ([C++](Easy/4256_Construct_Uniform_Parity_Array_I.cpp))
+- First Matching Character From Both Ends ([C++](Easy/4264_First_Matching_Character_From_Both_Ends.cpp))
 - Smallest Stable Index I ([C++](Easy/4284_Smallest_Stable_Index_I.cpp))
 - Create Grid With Exactly One Path ([C++](Easy/4342_Create_Grid_With_Exactly_One_Path.cpp))
 - Maximize Pair Strength Using GCD ([C++](Easy/4371_Maximize_Pair_Strength_Using_GCD.cpp))
@@ -149,7 +150,7 @@ Total Solved: 134
 
 | Difficulty | Count |
 |------------|--------|
-| Easy | 37 |
+| Easy | 38 |
 | Medium | 85 |
 | Hard | 12 |
 
