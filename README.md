@@ -1,6 +1,6 @@
 # LeetCode Solutions
 
-Total Solved: 135
+Total Solved: 136
 
 ## Easy
 
@@ -50,6 +50,7 @@ Total Solved: 135
 - Combination Sum ([C++](Medium/0039_Combination_Sum.cpp))
 - Combination Sum II ([C++](Medium/0040_Combination_Sum_II.cpp))
 - Permutations II ([C++](Medium/0047_Permutations_II.cpp))
+- Spiral Matrix ([C++](Medium/0054_Spiral_Matrix.cpp))
 - Jump Game ([C++](Medium/0055_Jump_Game.cpp))
 - Set Matrix Zeroes ([C++](Medium/0073_Set_Matrix_Zeroes.cpp))
 - Search a 2D Matrix ([C++](Medium/0074_Search_a_2D_Matrix.cpp))
@@ -151,7 +152,7 @@ Total Solved: 135
 | Difficulty | Count |
 |------------|--------|
 | Easy | 38 |
-| Medium | 85 |
+| Medium | 86 |
 | Hard | 12 |
 
 ---
