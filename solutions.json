@@ -1766,5 +1766,18 @@
     "submissionId": "2209252491",
     "timestamp": "1796378410",
     "path": "Medium/0054_Spiral_Matrix.cpp"
+  },
+  {
+    "problemId": "15",
+    "problemTitle": "3Sum",
+    "problemSlug": "3sum",
+    "difficulty": "Medium",
+    "language": "C++",
+    "extension": "cpp",
+    "runtime": "43 ms",
+    "memory": "29 MB",
+    "submissionId": "2017796645",
+    "timestamp": "1780201510",
+    "path": "Medium/0015_3Sum.cpp"
   }
 ]
