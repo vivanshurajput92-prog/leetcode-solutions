@@ -1740,5 +1740,18 @@
     "submissionId": "2207984590",
     "timestamp": "1796223234",
     "path": "Medium/1308_Smallest_String_With_Swaps.cpp"
+  },
+  {
+    "problemId": "4264",
+    "problemTitle": "First Matching Character From Both Ends",
+    "problemSlug": "first-matching-character-from-both-ends",
+    "difficulty": "Easy",
+    "language": "C++",
+    "extension": "cpp",
+    "runtime": "0 ms",
+    "memory": "9 MB",
+    "submissionId": "2209236733",
+    "timestamp": "1796376798",
+    "path": "Easy/4264_First_Matching_Character_From_Both_Ends.cpp"
   }
 ]
