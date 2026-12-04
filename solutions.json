@@ -1753,5 +1753,18 @@
     "submissionId": "2209236733",
     "timestamp": "1796376798",
     "path": "Easy/4264_First_Matching_Character_From_Both_Ends.cpp"
+  },
+  {
+    "problemId": "54",
+    "problemTitle": "Spiral Matrix",
+    "problemSlug": "spiral-matrix",
+    "difficulty": "Medium",
+    "language": "C++",
+    "extension": "cpp",
+    "runtime": "0 ms",
+    "memory": "9.4 MB",
+    "submissionId": "2209252491",
+    "timestamp": "1796378410",
+    "path": "Medium/0054_Spiral_Matrix.cpp"
   }
 ]
