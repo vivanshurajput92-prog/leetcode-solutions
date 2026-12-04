@@ -1774,10 +1774,10 @@
     "difficulty": "Medium",
     "language": "C++",
     "extension": "cpp",
-    "runtime": "43 ms",
-    "memory": "29 MB",
-    "submissionId": "2017796645",
-    "timestamp": "1780201510",
+    "runtime": "47 ms",
+    "memory": "29.1 MB",
+    "submissionId": "2209273983",
+    "timestamp": "1796380695",
     "path": "Medium/0015_3Sum.cpp"
   }
 ]
