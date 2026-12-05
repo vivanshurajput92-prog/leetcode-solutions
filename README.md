@@ -1,6 +1,6 @@
 # LeetCode Solutions
 
-Total Solved: 137
+Total Solved: 138
 
 ## Easy
 
@@ -113,6 +113,7 @@ Total Solved: 137
 - Remove Methods From Project ([C++](Medium/3561_Remove_Methods_From_Project.cpp))
 - Count Islands With Total Value Divisible by K ([C++](Medium/3823_Count_Islands_With_Total_Value_Divisible_by_K.cpp))
 - Minimum Swaps to Sort by Digit Sum ([C++](Medium/3847_Minimum_Swaps_to_Sort_by_Digit_Sum.cpp))
+- Resulting String After Adjacent Removals ([C++](Medium/3860_Resulting_String_After_Adjacent_Removals.cpp))
 - Twisted Mirror Path Count ([C++](Medium/3938_Twisted_Mirror_Path_Count.cpp))
 - Maximum K to Sort a Permutation ([C++](Medium/3950_Maximum_K_to_Sort_a_Permutation.cpp))
 - Lexicographically Smallest Permutation Greater Than Target ([C++](Medium/4020_Lexicographically_Smallest_Permutation_Greater_Than_Target.cpp))
@@ -153,7 +154,7 @@ Total Solved: 137
 | Difficulty | Count |
 |------------|--------|
 | Easy | 38 |
-| Medium | 87 |
+| Medium | 88 |
 | Hard | 12 |
 
 ---
