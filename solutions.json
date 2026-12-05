@@ -1779,5 +1779,18 @@
     "submissionId": "2209273983",
     "timestamp": "1796380695",
     "path": "Medium/0015_3Sum.cpp"
+  },
+  {
+    "problemId": "3860",
+    "problemTitle": "Resulting String After Adjacent Removals",
+    "problemSlug": "resulting-string-after-adjacent-removals",
+    "difficulty": "Medium",
+    "language": "C++",
+    "extension": "cpp",
+    "runtime": "108 ms",
+    "memory": "61.9 MB",
+    "submissionId": "2209804943",
+    "timestamp": "1796454144",
+    "path": "Medium/3860_Resulting_String_After_Adjacent_Removals.cpp"
   }
 ]
