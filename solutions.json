@@ -1,5 +1,18 @@
 [
   {
+    "problemId": "3860",
+    "problemTitle": "Resulting String After Adjacent Removals",
+    "problemSlug": "resulting-string-after-adjacent-removals",
+    "difficulty": "Medium",
+    "language": "C#",
+    "extension": "cs",
+    "runtime": "58 ms",
+    "memory": "62 MB",
+    "submissionId": "2209823058",
+    "timestamp": "1796456038",
+    "path": "Medium/3860_Resulting_String_After_Adjacent_Removals.cs"
+  },
+  {
     "problemId": "486",
     "problemTitle": "Predict the Winner",
     "problemSlug": "predict-the-winner",
@@ -1794,16 +1807,16 @@
     "path": "Medium/3860_Resulting_String_After_Adjacent_Removals.cpp"
   },
   {
-    "problemId": "3860",
-    "problemTitle": "Resulting String After Adjacent Removals",
-    "problemSlug": "resulting-string-after-adjacent-removals",
+    "problemId": "4470",
+    "problemTitle": "Minimum Operations to Make Array Palindromic",
+    "problemSlug": "minimum-operations-to-make-array-palindromic",
     "difficulty": "Medium",
-    "language": "C#",
-    "extension": "cs",
-    "runtime": "58 ms",
-    "memory": "62 MB",
-    "submissionId": "2209823058",
-    "timestamp": "1796456038",
-    "path": "Medium/3860_Resulting_String_After_Adjacent_Removals.cs"
+    "language": "C++",
+    "extension": "cpp",
+    "runtime": "283 ms",
+    "memory": "268.3 MB",
+    "submissionId": "2210665734",
+    "timestamp": "1796548744",
+    "path": "Medium/4470_Minimum_Operations_to_Make_Array_Palindromic.cpp"
   }
 ]
