@@ -1818,5 +1818,18 @@
     "submissionId": "2210665734",
     "timestamp": "1796548744",
     "path": "Medium/4470_Minimum_Operations_to_Make_Array_Palindromic.cpp"
+  },
+  {
+    "problemId": "2191",
+    "problemTitle": "Minimum Number of Food Buckets to Feed the Hamsters",
+    "problemSlug": "minimum-number-of-food-buckets-to-feed-the-hamsters",
+    "difficulty": "Medium",
+    "language": "C++",
+    "extension": "cpp",
+    "runtime": "41 ms",
+    "memory": "23.6 MB",
+    "submissionId": "2211276212",
+    "timestamp": "1796626475",
+    "path": "Medium/2191_Minimum_Number_of_Food_Buckets_to_Feed_the_Hamsters.cpp"
   }
 ]
