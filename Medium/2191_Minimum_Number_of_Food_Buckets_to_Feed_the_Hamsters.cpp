@@ -3,8 +3,8 @@
  * Problem ID: 2191
  * Difficulty: Medium
  * Language: C++
- * Runtime: 41 ms
- * Memory: 23.6 MB
+ * Runtime: 3 ms
+ * Memory: 12.9 MB
  * Synced From: LeetCode
  * Date: 2026-12-07
  */
@@ -24,16 +24,16 @@ public:
             }
         }
         int ct = 0;
-        unordered_set<int> fill;
+        int last = -1;
         for(int i=0;i<n;i++){
             if(s[i] == 'H'){
-                if(fill.find(i-1) != fill.end()) continue;
+                if(i > 0 && last == i-1) continue;
                 if(i < n-1 && s[i+1] == '.'){
-                    fill.insert(i+1);
+                    last = i+1;
                     ct++;
                 }
                 else if(i > 0 && s[i-1] == '.'){
-                    fill.insert(i-1);
+                    last = i-1;
                     ct++;
                 }
             }
