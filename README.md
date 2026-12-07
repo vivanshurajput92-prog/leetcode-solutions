@@ -1,6 +1,6 @@
 # LeetCode Solutions
 
-Total Solved: 139
+Total Solved: 140
 
 ## Easy
 
@@ -100,6 +100,7 @@ Total Solved: 139
 - Sum Game ([C++](Medium/2039_Sum_Game.cpp))
 - Stone Game IX ([C++](Medium/2156_Stone_Game_IX.cpp))
 - Find the Minimum and Maximum Number of Nodes Between Critical Points ([C++](Medium/2182_Find_the_Minimum_and_Maximum_Number_of_Nodes_Between_Critical_Points.cpp))
+- Minimum Number of Food Buckets to Feed the Hamsters ([C++](Medium/2191_Minimum_Number_of_Food_Buckets_to_Feed_the_Hamsters.cpp))
 - Removing Minimum and Maximum From Array ([C++](Medium/2212_Removing_Minimum_and_Maximum_From_Array.cpp))
 - Count Nodes Equal to Average of Subtree ([C++](Medium/2347_Count_Nodes_Equal_to_Average_of_Subtree.cpp))
 - Minimum Sum of Squared Difference ([C++](Medium/2418_Minimum_Sum_of_Squared_Difference.cpp))
@@ -155,7 +156,7 @@ Total Solved: 139
 | Difficulty | Count |
 |------------|--------|
 | Easy | 38 |
-| Medium | 89 |
+| Medium | 90 |
 | Hard | 12 |
 
 ---
