@@ -1826,10 +1826,10 @@
     "difficulty": "Medium",
     "language": "C++",
     "extension": "cpp",
-    "runtime": "41 ms",
-    "memory": "23.6 MB",
-    "submissionId": "2211276212",
-    "timestamp": "1796626475",
+    "runtime": "3 ms",
+    "memory": "12.9 MB",
+    "submissionId": "2211277377",
+    "timestamp": "1796626574",
     "path": "Medium/2191_Minimum_Number_of_Food_Buckets_to_Feed_the_Hamsters.cpp"
   }
 ]
