@@ -1839,10 +1839,10 @@
     "difficulty": "Medium",
     "language": "C++",
     "extension": "cpp",
-    "runtime": "18 ms",
-    "memory": "94.9 MB",
-    "submissionId": "2212086877",
-    "timestamp": "1796712120",
+    "runtime": "3 ms",
+    "memory": "82.2 MB",
+    "submissionId": "2212089360",
+    "timestamp": "1796712292",
     "path": "Medium/2342_Minimum_Average_Difference.cpp"
   }
 ]
