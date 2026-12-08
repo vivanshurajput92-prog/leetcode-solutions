@@ -1831,5 +1831,18 @@
     "submissionId": "2211277377",
     "timestamp": "1796626574",
     "path": "Medium/2191_Minimum_Number_of_Food_Buckets_to_Feed_the_Hamsters.cpp"
+  },
+  {
+    "problemId": "2342",
+    "problemTitle": "Minimum Average Difference",
+    "problemSlug": "minimum-average-difference",
+    "difficulty": "Medium",
+    "language": "C++",
+    "extension": "cpp",
+    "runtime": "18 ms",
+    "memory": "94.9 MB",
+    "submissionId": "2212086877",
+    "timestamp": "1796712120",
+    "path": "Medium/2342_Minimum_Average_Difference.cpp"
   }
 ]
