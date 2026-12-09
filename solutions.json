@@ -1844,5 +1844,18 @@
     "submissionId": "2212089360",
     "timestamp": "1796712292",
     "path": "Medium/2342_Minimum_Average_Difference.cpp"
+  },
+  {
+    "problemId": "436",
+    "problemTitle": "Find Right Interval",
+    "problemSlug": "find-right-interval",
+    "difficulty": "Medium",
+    "language": "C++",
+    "extension": "cpp",
+    "runtime": "28 ms",
+    "memory": "35.6 MB",
+    "submissionId": "2213264847",
+    "timestamp": "1796829313",
+    "path": "Medium/0436_Find_Right_Interval.cpp"
   }
 ]
