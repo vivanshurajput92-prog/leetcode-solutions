@@ -1857,5 +1857,18 @@
     "submissionId": "2213264847",
     "timestamp": "1796829313",
     "path": "Medium/0436_Find_Right_Interval.cpp"
+  },
+  {
+    "problemId": "2388",
+    "problemTitle": "Replace Elements in an Array",
+    "problemSlug": "replace-elements-in-an-array",
+    "difficulty": "Medium",
+    "language": "C++",
+    "extension": "cpp",
+    "runtime": "134 ms",
+    "memory": "134 MB",
+    "submissionId": "2213715222",
+    "timestamp": "1796884600",
+    "path": "Medium/2388_Replace_Elements_in_an_Array.cpp"
   }
 ]
