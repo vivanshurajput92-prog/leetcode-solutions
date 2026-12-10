@@ -105,7 +105,7 @@ Total Solved: 143
 - Removing Minimum and Maximum From Array ([C++](Medium/2212_Removing_Minimum_and_Maximum_From_Array.cpp))
 - Minimum Average Difference ([C++](Medium/2342_Minimum_Average_Difference.cpp))
 - Count Nodes Equal to Average of Subtree ([C++](Medium/2347_Count_Nodes_Equal_to_Average_of_Subtree.cpp))
-- Replace Elements in an Array ([C++](Medium/2388_Replace_Elements_in_an_Array.cpp))
+- Replace Elements in an Array ([C++](Medium/2388_Replace_Elements_in_an_Array.cpp), [Python](Medium/2388_Replace_Elements_in_an_Array.py))
 - Minimum Sum of Squared Difference ([C++](Medium/2418_Minimum_Sum_of_Squared_Difference.cpp))
 - Minimum Score by Changing Two Elements ([C++](Medium/2706_Minimum_Score_by_Changing_Two_Elements.cpp))
 - Count Zero Request Servers ([C++](Medium/2833_Count_Zero_Request_Servers.cpp))
