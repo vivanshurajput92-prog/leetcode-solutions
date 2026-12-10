@@ -1870,5 +1870,18 @@
     "submissionId": "2213715222",
     "timestamp": "1796884600",
     "path": "Medium/2388_Replace_Elements_in_an_Array.cpp"
+  },
+  {
+    "problemId": "2388",
+    "problemTitle": "Replace Elements in an Array",
+    "problemSlug": "replace-elements-in-an-array",
+    "difficulty": "Medium",
+    "language": "Python",
+    "extension": "py",
+    "runtime": "165 ms",
+    "memory": "58.4 MB",
+    "submissionId": "2213727734",
+    "timestamp": "1796885443",
+    "path": "Medium/2388_Replace_Elements_in_an_Array.py"
   }
 ]
