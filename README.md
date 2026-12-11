@@ -1,6 +1,6 @@
 # LeetCode Solutions
 
-Total Solved: 143
+Total Solved: 144
 
 ## Easy
 
@@ -141,6 +141,7 @@ Total Solved: 143
 
 ## Hard
 
+- Median of Two Sorted Arrays ([C++](Hard/0004_Median_of_Two_Sorted_Arrays.cpp))
 - Longest Valid Parentheses ([C++](Hard/0032_Longest_Valid_Parentheses.cpp))
 - Distinct Subsequences ([C++](Hard/0115_Distinct_Subsequences.cpp))
 - Remove Invalid Parentheses ([C++](Hard/0301_Remove_Invalid_Parentheses.cpp))
@@ -160,7 +161,7 @@ Total Solved: 143
 |------------|--------|
 | Easy | 38 |
 | Medium | 93 |
-| Hard | 12 |
+| Hard | 13 |
 
 ---
 *README.md automatically updated by [LeetCelebrate](https://github.com/)*
