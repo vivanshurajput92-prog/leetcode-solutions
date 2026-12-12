@@ -1872,6 +1872,19 @@
     "path": "Medium/2388_Replace_Elements_in_an_Array.cpp"
   },
   {
+    "problemId": "4",
+    "problemTitle": "Median of Two Sorted Arrays",
+    "problemSlug": "median-of-two-sorted-arrays",
+    "difficulty": "Hard",
+    "language": "C++",
+    "extension": "cpp",
+    "runtime": "N/A",
+    "memory": "N/A",
+    "submissionId": "2214840815",
+    "timestamp": "1797003622",
+    "path": "Hard/0004_Median_of_Two_Sorted_Arrays.cpp"
+  },
+  {
     "problemId": "2388",
     "problemTitle": "Replace Elements in an Array",
     "problemSlug": "replace-elements-in-an-array",
@@ -1885,16 +1898,16 @@
     "path": "Medium/2388_Replace_Elements_in_an_Array.py"
   },
   {
-    "problemId": "4",
-    "problemTitle": "Median of Two Sorted Arrays",
-    "problemSlug": "median-of-two-sorted-arrays",
-    "difficulty": "Hard",
+    "problemId": "4101",
+    "problemTitle": "Maximum Product of Three Elements After One Replacement",
+    "problemSlug": "maximum-product-of-three-elements-after-one-replacement",
+    "difficulty": "Medium",
     "language": "C++",
     "extension": "cpp",
-    "runtime": "N/A",
-    "memory": "N/A",
-    "submissionId": "2214840815",
-    "timestamp": "1797003622",
-    "path": "Hard/0004_Median_of_Two_Sorted_Arrays.cpp"
+    "runtime": "5 ms",
+    "memory": "124 MB",
+    "submissionId": "2215194392",
+    "timestamp": "1797056404",
+    "path": "Medium/4101_Maximum_Product_of_Three_Elements_After_One_Replacement.cpp"
   }
 ]
