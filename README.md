@@ -1,6 +1,6 @@
 # LeetCode Solutions
 
-Total Solved: 145
+Total Solved: 146
 
 ## Easy
 
@@ -19,6 +19,7 @@ Total Solved: 145
 - Replace Elements with Greatest Element on Right Side ([C++](Easy/1231_Replace_Elements_with_Greatest_Element_on_Right_Side.cpp))
 - Find the Distance Value Between Two Arrays ([C++](Easy/1486_Find_the_Distance_Value_Between_Two_Arrays.cpp))
 - Maximum Nesting Depth of the Parentheses ([C++](Easy/1737_Maximum_Nesting_Depth_of_the_Parentheses.cpp))
+- Replace All Digits with Characters ([C++](Easy/1954_Replace_All_Digits_with_Characters.cpp))
 - Find Target Indices After Sorting Array ([C++](Easy/2210_Find_Target_Indices_After_Sorting_Array.cpp))
 - Check if All A's Appears Before All B's ([C++](Easy/2243_Check_if_All_As_Appears_Before_All_Bs.cpp))
 - Calculate Digit Sum of a String ([C++](Easy/2361_Calculate_Digit_Sum_of_a_String.cpp))
@@ -160,7 +161,7 @@ Total Solved: 145
 
 | Difficulty | Count |
 |------------|--------|
-| Easy | 38 |
+| Easy | 39 |
 | Medium | 94 |
 | Hard | 13 |
 
