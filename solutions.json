@@ -1885,6 +1885,19 @@
     "path": "Hard/0004_Median_of_Two_Sorted_Arrays.cpp"
   },
   {
+    "problemId": "4101",
+    "problemTitle": "Maximum Product of Three Elements After One Replacement",
+    "problemSlug": "maximum-product-of-three-elements-after-one-replacement",
+    "difficulty": "Medium",
+    "language": "C++",
+    "extension": "cpp",
+    "runtime": "5 ms",
+    "memory": "124 MB",
+    "submissionId": "2215194392",
+    "timestamp": "1797056404",
+    "path": "Medium/4101_Maximum_Product_of_Three_Elements_After_One_Replacement.cpp"
+  },
+  {
     "problemId": "2388",
     "problemTitle": "Replace Elements in an Array",
     "problemSlug": "replace-elements-in-an-array",
@@ -1898,16 +1911,16 @@
     "path": "Medium/2388_Replace_Elements_in_an_Array.py"
   },
   {
-    "problemId": "4101",
-    "problemTitle": "Maximum Product of Three Elements After One Replacement",
-    "problemSlug": "maximum-product-of-three-elements-after-one-replacement",
-    "difficulty": "Medium",
+    "problemId": "1954",
+    "problemTitle": "Replace All Digits with Characters",
+    "problemSlug": "replace-all-digits-with-characters",
+    "difficulty": "Easy",
     "language": "C++",
     "extension": "cpp",
-    "runtime": "5 ms",
-    "memory": "124 MB",
-    "submissionId": "2215194392",
-    "timestamp": "1797056404",
-    "path": "Medium/4101_Maximum_Product_of_Three_Elements_After_One_Replacement.cpp"
+    "runtime": "0 ms",
+    "memory": "8.2 MB",
+    "submissionId": "2215983312",
+    "timestamp": "1797146582",
+    "path": "Easy/1954_Replace_All_Digits_with_Characters.cpp"
   }
 ]
