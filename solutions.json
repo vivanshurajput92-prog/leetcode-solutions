@@ -1898,6 +1898,19 @@
     "path": "Medium/4101_Maximum_Product_of_Three_Elements_After_One_Replacement.cpp"
   },
   {
+    "problemId": "1954",
+    "problemTitle": "Replace All Digits with Characters",
+    "problemSlug": "replace-all-digits-with-characters",
+    "difficulty": "Easy",
+    "language": "C++",
+    "extension": "cpp",
+    "runtime": "0 ms",
+    "memory": "8.2 MB",
+    "submissionId": "2215983312",
+    "timestamp": "1797146582",
+    "path": "Easy/1954_Replace_All_Digits_with_Characters.cpp"
+  },
+  {
     "problemId": "2388",
     "problemTitle": "Replace Elements in an Array",
     "problemSlug": "replace-elements-in-an-array",
@@ -1911,16 +1924,16 @@
     "path": "Medium/2388_Replace_Elements_in_an_Array.py"
   },
   {
-    "problemId": "1954",
-    "problemTitle": "Replace All Digits with Characters",
-    "problemSlug": "replace-all-digits-with-characters",
-    "difficulty": "Easy",
+    "problemId": "2103",
+    "problemTitle": "Find All Groups of Farmland",
+    "problemSlug": "find-all-groups-of-farmland",
+    "difficulty": "Medium",
     "language": "C++",
     "extension": "cpp",
-    "runtime": "0 ms",
-    "memory": "8.2 MB",
-    "submissionId": "2215983312",
-    "timestamp": "1797146582",
-    "path": "Easy/1954_Replace_All_Digits_with_Characters.cpp"
+    "runtime": "182 ms",
+    "memory": "154.3 MB",
+    "submissionId": "2217447655",
+    "timestamp": "1797318558",
+    "path": "Medium/2103_Find_All_Groups_of_Farmland.cpp"
   }
 ]
