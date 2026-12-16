@@ -1,6 +1,6 @@
 # LeetCode Solutions
 
-Total Solved: 147
+Total Solved: 148
 
 ## Easy
 
@@ -127,6 +127,7 @@ Total Solved: 147
 - Climbing Stairs II ([C++](Medium/4041_Climbing_Stairs_II.cpp))
 - Maximum Alternating Sum of Squares ([C++](Medium/4078_Maximum_Alternating_Sum_of_Squares.cpp))
 - Maximize Sum of Squares of Digits ([C++](Medium/4084_Maximize_Sum_of_Squares_of_Digits.cpp))
+- Longest Non-Decreasing Subarray After Replacing at Most One Element ([C++](Medium/4098_Longest_Non-Decreasing_Subarray_After_Replacing_at_Most_One_Element.cpp))
 - Maximum Product of Three Elements After One Replacement ([C++](Medium/4101_Maximum_Product_of_Three_Elements_After_One_Replacement.cpp))
 - Shortest Path With At Most K Consecutive Identical Characters ([C++](Medium/4104_Shortest_Path_With_At_Most_K_Consecutive_Identical_Characters.cpp))
 - Minimum Cost to Acquire Required Items ([C++](Medium/4147_Minimum_Cost_to_Acquire_Required_Items.cpp))
@@ -163,7 +164,7 @@ Total Solved: 147
 | Difficulty | Count |
 |------------|--------|
 | Easy | 39 |
-| Medium | 95 |
+| Medium | 96 |
 | Hard | 13 |
 
 ---
