@@ -1,6 +1,6 @@
 # LeetCode Solutions
 
-Total Solved: 148
+Total Solved: 149
 
 ## Easy
 
@@ -134,6 +134,7 @@ Total Solved: 148
 - Minimum Operations to Sort a Permutation ([C++](Medium/4184_Minimum_Operations_to_Sort_a_Permutation.cpp))
 - Minimum XOR Path in a Grid ([C++](Medium/4205_Minimum_XOR_Path_in_a_Grid.cpp))
 - Minimum Operations to Sort a String ([C++](Medium/4220_Minimum_Operations_to_Sort_a_String.cpp))
+- Longest Arithmetic Sequence After Changing At Most One Element ([C++](Medium/4230_Longest_Arithmetic_Sequence_After_Changing_At_Most_One_Element.cpp))
 - Construct Uniform Parity Array II ([C++](Medium/4258_Construct_Uniform_Parity_Array_II.cpp))
 - Smallest Stable Index II ([C++](Medium/4285_Smallest_Stable_Index_II.cpp))
 - Count Subarrays With Even Odd Ratio I ([C++](Medium/4323_Count_Subarrays_With_Even_Odd_Ratio_I.cpp))
@@ -164,7 +165,7 @@ Total Solved: 148
 | Difficulty | Count |
 |------------|--------|
 | Easy | 39 |
-| Medium | 96 |
+| Medium | 97 |
 | Hard | 13 |
 
 ---
