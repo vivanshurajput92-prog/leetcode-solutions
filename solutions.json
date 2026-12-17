@@ -1924,6 +1924,19 @@
     "path": "Medium/2103_Find_All_Groups_of_Farmland.cpp"
   },
   {
+    "problemId": "4098",
+    "problemTitle": "Longest Non-Decreasing Subarray After Replacing at Most One Element",
+    "problemSlug": "longest-non-decreasing-subarray-after-replacing-at-most-one-element",
+    "difficulty": "Medium",
+    "language": "C++",
+    "extension": "cpp",
+    "runtime": "59 ms",
+    "memory": "190.1 MB",
+    "submissionId": "2218388802",
+    "timestamp": "1797422408",
+    "path": "Medium/4098_Longest_Non-Decreasing_Subarray_After_Replacing_at_Most_One_Element.cpp"
+  },
+  {
     "problemId": "2388",
     "problemTitle": "Replace Elements in an Array",
     "problemSlug": "replace-elements-in-an-array",
@@ -1937,16 +1950,16 @@
     "path": "Medium/2388_Replace_Elements_in_an_Array.py"
   },
   {
-    "problemId": "4098",
-    "problemTitle": "Longest Non-Decreasing Subarray After Replacing at Most One Element",
-    "problemSlug": "longest-non-decreasing-subarray-after-replacing-at-most-one-element",
+    "problemId": "4230",
+    "problemTitle": "Longest Arithmetic Sequence After Changing At Most One Element",
+    "problemSlug": "longest-arithmetic-sequence-after-changing-at-most-one-element",
     "difficulty": "Medium",
     "language": "C++",
     "extension": "cpp",
-    "runtime": "59 ms",
-    "memory": "190.1 MB",
-    "submissionId": "2218388802",
-    "timestamp": "1797422408",
-    "path": "Medium/4098_Longest_Non-Decreasing_Subarray_After_Replacing_at_Most_One_Element.cpp"
+    "runtime": "36 ms",
+    "memory": "227.1 MB",
+    "submissionId": "2219274364",
+    "timestamp": "1797523713",
+    "path": "Medium/4230_Longest_Arithmetic_Sequence_After_Changing_At_Most_One_Element.cpp"
   }
 ]
