@@ -1,6 +1,6 @@
 # LeetCode Solutions
 
-Total Solved: 150
+Total Solved: 151
 
 ## Easy
 
@@ -20,6 +20,7 @@ Total Solved: 150
 - Find the Distance Value Between Two Arrays ([C++](Easy/1486_Find_the_Distance_Value_Between_Two_Arrays.cpp))
 - Maximum Nesting Depth of the Parentheses ([C++](Easy/1737_Maximum_Nesting_Depth_of_the_Parentheses.cpp))
 - Replace All Digits with Characters ([C++](Easy/1954_Replace_All_Digits_with_Characters.cpp))
+- Check If String Is a Prefix of Array ([C++](Easy/2093_Check_If_String_Is_a_Prefix_of_Array.cpp))
 - Find Target Indices After Sorting Array ([C++](Easy/2210_Find_Target_Indices_After_Sorting_Array.cpp))
 - Check if All A's Appears Before All B's ([C++](Easy/2243_Check_if_All_As_Appears_Before_All_Bs.cpp))
 - Calculate Digit Sum of a String ([C++](Easy/2361_Calculate_Digit_Sum_of_a_String.cpp))
@@ -165,7 +166,7 @@ Total Solved: 150
 
 | Difficulty | Count |
 |------------|--------|
-| Easy | 39 |
+| Easy | 40 |
 | Medium | 97 |
 | Hard | 14 |
 
