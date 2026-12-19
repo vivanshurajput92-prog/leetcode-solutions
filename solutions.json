@@ -1950,6 +1950,19 @@
     "path": "Medium/4230_Longest_Arithmetic_Sequence_After_Changing_At_Most_One_Element.cpp"
   },
   {
+    "problemId": "30",
+    "problemTitle": "Substring with Concatenation of All Words",
+    "problemSlug": "substring-with-concatenation-of-all-words",
+    "difficulty": "Hard",
+    "language": "C++",
+    "extension": "cpp",
+    "runtime": "24 ms",
+    "memory": "23.6 MB",
+    "submissionId": "2219957003",
+    "timestamp": "1797611280",
+    "path": "Hard/0030_Substring_with_Concatenation_of_All_Words.cpp"
+  },
+  {
     "problemId": "2388",
     "problemTitle": "Replace Elements in an Array",
     "problemSlug": "replace-elements-in-an-array",
@@ -1963,16 +1976,16 @@
     "path": "Medium/2388_Replace_Elements_in_an_Array.py"
   },
   {
-    "problemId": "30",
-    "problemTitle": "Substring with Concatenation of All Words",
-    "problemSlug": "substring-with-concatenation-of-all-words",
-    "difficulty": "Hard",
+    "problemId": "2093",
+    "problemTitle": "Check If String Is a Prefix of Array",
+    "problemSlug": "check-if-string-is-a-prefix-of-array",
+    "difficulty": "Easy",
     "language": "C++",
     "extension": "cpp",
-    "runtime": "24 ms",
-    "memory": "23.6 MB",
-    "submissionId": "2219957003",
-    "timestamp": "1797611280",
-    "path": "Hard/0030_Substring_with_Concatenation_of_All_Words.cpp"
+    "runtime": "0 ms",
+    "memory": "16.9 MB",
+    "submissionId": "2220418363",
+    "timestamp": "1797678128",
+    "path": "Easy/2093_Check_If_String_Is_a_Prefix_of_Array.cpp"
   }
 ]
