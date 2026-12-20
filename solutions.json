@@ -2021,10 +2021,10 @@
     "difficulty": "Medium",
     "language": "C++",
     "extension": "cpp",
-    "runtime": "224 ms",
-    "memory": "255.1 MB",
-    "submissionId": "2221368271",
-    "timestamp": "1797788717",
+    "runtime": "231 ms",
+    "memory": "255.2 MB",
+    "submissionId": "2221368500",
+    "timestamp": "1797788736",
     "path": "Medium/4489_Count_Subarrays_With_Exactly_Two_Equal_Endpoints.cpp"
   }
 ]
