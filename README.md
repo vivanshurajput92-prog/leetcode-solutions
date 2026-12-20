@@ -1,6 +1,6 @@
 # LeetCode Solutions
 
-Total Solved: 154
+Total Solved: 155
 
 ## Easy
 
@@ -45,6 +45,7 @@ Total Solved: 154
 - Create Grid With Exactly One Path ([C++](Easy/4342_Create_Grid_With_Exactly_One_Path.cpp))
 - Maximize Pair Strength Using GCD ([C++](Easy/4371_Maximize_Pair_Strength_Using_GCD.cpp))
 - Number of Intersecting Interval Pairs I ([C++](Easy/4418_Number_of_Intersecting_Interval_Pairs_I.cpp))
+- Sum of Subarray Extremum Ratios I ([C++](Easy/4502_Sum_of_Subarray_Extremum_Ratios_I.cpp))
 
 ## Medium
 
@@ -169,7 +170,7 @@ Total Solved: 154
 
 | Difficulty | Count |
 |------------|--------|
-| Easy | 41 |
+| Easy | 42 |
 | Medium | 99 |
 | Hard | 14 |
 
