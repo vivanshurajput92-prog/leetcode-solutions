@@ -1,0 +1,16 @@
+/*
+ * Problem: Fix Names in a Table
+ * Problem ID: 1811
+ * Difficulty: Easy
+ * Language: Pandas
+ * Runtime: 329 ms
+ * Memory: 76.8 MB
+ * Synced From: LeetCode
+ * Date: 2026-12-20
+ */
+
+import pandas as pd
+
+def fix_names(users: pd.DataFrame) -> pd.DataFrame:
+    users['name'] = users['name'].str.capitalize()
+    return users.sort_values(by='user_id')
