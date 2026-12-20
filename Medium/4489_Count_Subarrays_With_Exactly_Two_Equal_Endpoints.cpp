@@ -3,8 +3,8 @@
  * Problem ID: 4489
  * Difficulty: Medium
  * Language: C++
- * Runtime: 224 ms
- * Memory: 255.1 MB
+ * Runtime: 231 ms
+ * Memory: 255.2 MB
  * Synced From: LeetCode
  * Date: 2026-12-20
  */
@@ -18,7 +18,7 @@ public:
             m[nums[i]]++;
         }
         int ans = 0;
-        for(auto p : m){
+        for(auto &p : m){
             ans += p.second - 1;
         }
         return ans;
