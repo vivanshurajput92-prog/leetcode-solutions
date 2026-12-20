@@ -1989,6 +1989,19 @@
     "path": "Medium/2227_Sum_of_Subarray_Ranges.cpp"
   },
   {
+    "problemId": "1811",
+    "problemTitle": "Fix Names in a Table",
+    "problemSlug": "fix-names-in-a-table",
+    "difficulty": "Easy",
+    "language": "Pandas",
+    "extension": "txt",
+    "runtime": "329 ms",
+    "memory": "76.8 MB",
+    "submissionId": "2221076898",
+    "timestamp": "1797756564",
+    "path": "Easy/1811_Fix_Names_in_a_Table.txt"
+  },
+  {
     "problemId": "2388",
     "problemTitle": "Replace Elements in an Array",
     "problemSlug": "replace-elements-in-an-array",
@@ -2002,16 +2015,16 @@
     "path": "Medium/2388_Replace_Elements_in_an_Array.py"
   },
   {
-    "problemId": "1811",
-    "problemTitle": "Fix Names in a Table",
-    "problemSlug": "fix-names-in-a-table",
-    "difficulty": "Easy",
-    "language": "Pandas",
-    "extension": "txt",
-    "runtime": "329 ms",
-    "memory": "76.8 MB",
-    "submissionId": "2221076898",
-    "timestamp": "1797756564",
-    "path": "Easy/1811_Fix_Names_in_a_Table.txt"
+    "problemId": "4489",
+    "problemTitle": "Count Subarrays With Exactly Two Equal Endpoints",
+    "problemSlug": "count-subarrays-with-exactly-two-equal-endpoints",
+    "difficulty": "Medium",
+    "language": "C++",
+    "extension": "cpp",
+    "runtime": "224 ms",
+    "memory": "255.1 MB",
+    "submissionId": "2221368271",
+    "timestamp": "1797788717",
+    "path": "Medium/4489_Count_Subarrays_With_Exactly_Two_Equal_Endpoints.cpp"
   }
 ]
