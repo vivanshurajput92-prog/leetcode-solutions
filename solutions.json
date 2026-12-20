@@ -1989,6 +1989,19 @@
     "path": "Medium/2227_Sum_of_Subarray_Ranges.cpp"
   },
   {
+    "problemId": "4489",
+    "problemTitle": "Count Subarrays With Exactly Two Equal Endpoints",
+    "problemSlug": "count-subarrays-with-exactly-two-equal-endpoints",
+    "difficulty": "Medium",
+    "language": "C++",
+    "extension": "cpp",
+    "runtime": "231 ms",
+    "memory": "255.2 MB",
+    "submissionId": "2221368500",
+    "timestamp": "1797788736",
+    "path": "Medium/4489_Count_Subarrays_With_Exactly_Two_Equal_Endpoints.cpp"
+  },
+  {
     "problemId": "1811",
     "problemTitle": "Fix Names in a Table",
     "problemSlug": "fix-names-in-a-table",
@@ -2015,16 +2028,16 @@
     "path": "Medium/2388_Replace_Elements_in_an_Array.py"
   },
   {
-    "problemId": "4489",
-    "problemTitle": "Count Subarrays With Exactly Two Equal Endpoints",
-    "problemSlug": "count-subarrays-with-exactly-two-equal-endpoints",
-    "difficulty": "Medium",
+    "problemId": "4502",
+    "problemTitle": "Sum of Subarray Extremum Ratios I",
+    "problemSlug": "sum-of-subarray-extremum-ratios-i",
+    "difficulty": "Easy",
     "language": "C++",
     "extension": "cpp",
-    "runtime": "231 ms",
-    "memory": "255.2 MB",
-    "submissionId": "2221368500",
-    "timestamp": "1797788736",
-    "path": "Medium/4489_Count_Subarrays_With_Exactly_Two_Equal_Endpoints.cpp"
+    "runtime": "3 ms",
+    "memory": "31.6 MB",
+    "submissionId": "2221371503",
+    "timestamp": "1797789026",
+    "path": "Easy/4502_Sum_of_Subarray_Extremum_Ratios_I.cpp"
   }
 ]
