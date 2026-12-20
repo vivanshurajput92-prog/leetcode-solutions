@@ -1,6 +1,6 @@
 # LeetCode Solutions
 
-Total Solved: 153
+Total Solved: 154
 
 ## Easy
 
@@ -146,6 +146,7 @@ Total Solved: 153
 - Count Valid Substrings I ([C++](Medium/4467_Count_Valid_Substrings_I.cpp))
 - Count Valid Substrings II ([C++](Medium/4468_Count_Valid_Substrings_II.cpp))
 - Minimum Operations to Make Array Palindromic ([C++](Medium/4470_Minimum_Operations_to_Make_Array_Palindromic.cpp))
+- Count Subarrays With Exactly Two Equal Endpoints ([C++](Medium/4489_Count_Subarrays_With_Exactly_Two_Equal_Endpoints.cpp))
 
 ## Hard
 
@@ -169,7 +170,7 @@ Total Solved: 153
 | Difficulty | Count |
 |------------|--------|
 | Easy | 41 |
-| Medium | 98 |
+| Medium | 99 |
 | Hard | 14 |
 
 ---
