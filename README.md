@@ -1,6 +1,6 @@
 # LeetCode Solutions
 
-Total Solved: 151
+Total Solved: 152
 
 ## Easy
 
@@ -106,6 +106,7 @@ Total Solved: 151
 - Find the Minimum and Maximum Number of Nodes Between Critical Points ([C++](Medium/2182_Find_the_Minimum_and_Maximum_Number_of_Nodes_Between_Critical_Points.cpp))
 - Minimum Number of Food Buckets to Feed the Hamsters ([C++](Medium/2191_Minimum_Number_of_Food_Buckets_to_Feed_the_Hamsters.cpp))
 - Removing Minimum and Maximum From Array ([C++](Medium/2212_Removing_Minimum_and_Maximum_From_Array.cpp))
+- Sum of Subarray Ranges ([C++](Medium/2227_Sum_of_Subarray_Ranges.cpp))
 - Minimum Average Difference ([C++](Medium/2342_Minimum_Average_Difference.cpp))
 - Count Nodes Equal to Average of Subtree ([C++](Medium/2347_Count_Nodes_Equal_to_Average_of_Subtree.cpp))
 - Replace Elements in an Array ([C++](Medium/2388_Replace_Elements_in_an_Array.cpp), [Python](Medium/2388_Replace_Elements_in_an_Array.py))
@@ -167,7 +168,7 @@ Total Solved: 151
 | Difficulty | Count |
 |------------|--------|
 | Easy | 40 |
-| Medium | 97 |
+| Medium | 98 |
 | Hard | 14 |
 
 ---
