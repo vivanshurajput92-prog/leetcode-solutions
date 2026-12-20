@@ -1,6 +1,6 @@
 # LeetCode Solutions
 
-Total Solved: 152
+Total Solved: 153
 
 ## Easy
 
@@ -19,6 +19,7 @@ Total Solved: 152
 - Replace Elements with Greatest Element on Right Side ([C++](Easy/1231_Replace_Elements_with_Greatest_Element_on_Right_Side.cpp))
 - Find the Distance Value Between Two Arrays ([C++](Easy/1486_Find_the_Distance_Value_Between_Two_Arrays.cpp))
 - Maximum Nesting Depth of the Parentheses ([C++](Easy/1737_Maximum_Nesting_Depth_of_the_Parentheses.cpp))
+- Fix Names in a Table ([Pandas](Easy/1811_Fix_Names_in_a_Table.txt))
 - Replace All Digits with Characters ([C++](Easy/1954_Replace_All_Digits_with_Characters.cpp))
 - Check If String Is a Prefix of Array ([C++](Easy/2093_Check_If_String_Is_a_Prefix_of_Array.cpp))
 - Find Target Indices After Sorting Array ([C++](Easy/2210_Find_Target_Indices_After_Sorting_Array.cpp))
@@ -167,7 +168,7 @@ Total Solved: 152
 
 | Difficulty | Count |
 |------------|--------|
-| Easy | 40 |
+| Easy | 41 |
 | Medium | 98 |
 | Hard | 14 |
 
