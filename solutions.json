@@ -1963,6 +1963,19 @@
     "path": "Hard/0030_Substring_with_Concatenation_of_All_Words.cpp"
   },
   {
+    "problemId": "2093",
+    "problemTitle": "Check If String Is a Prefix of Array",
+    "problemSlug": "check-if-string-is-a-prefix-of-array",
+    "difficulty": "Easy",
+    "language": "C++",
+    "extension": "cpp",
+    "runtime": "0 ms",
+    "memory": "16.9 MB",
+    "submissionId": "2220418363",
+    "timestamp": "1797678128",
+    "path": "Easy/2093_Check_If_String_Is_a_Prefix_of_Array.cpp"
+  },
+  {
     "problemId": "2388",
     "problemTitle": "Replace Elements in an Array",
     "problemSlug": "replace-elements-in-an-array",
@@ -1976,16 +1989,16 @@
     "path": "Medium/2388_Replace_Elements_in_an_Array.py"
   },
   {
-    "problemId": "2093",
-    "problemTitle": "Check If String Is a Prefix of Array",
-    "problemSlug": "check-if-string-is-a-prefix-of-array",
-    "difficulty": "Easy",
+    "problemId": "2227",
+    "problemTitle": "Sum of Subarray Ranges",
+    "problemSlug": "sum-of-subarray-ranges",
+    "difficulty": "Medium",
     "language": "C++",
     "extension": "cpp",
-    "runtime": "0 ms",
-    "memory": "16.9 MB",
-    "submissionId": "2220418363",
-    "timestamp": "1797678128",
-    "path": "Easy/2093_Check_If_String_Is_a_Prefix_of_Array.cpp"
+    "runtime": "23 ms",
+    "memory": "13.7 MB",
+    "submissionId": "2221070060",
+    "timestamp": "1797755656",
+    "path": "Medium/2227_Sum_of_Subarray_Ranges.cpp"
   }
 ]
