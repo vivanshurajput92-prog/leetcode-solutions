@@ -1,6 +1,6 @@
 # LeetCode Solutions
 
-Total Solved: 155
+Total Solved: 156
 
 ## Easy
 
@@ -52,6 +52,7 @@ Total Solved: 155
 - Add Two Numbers ([C++](Medium/0002_Add_Two_Numbers.cpp))
 - 3Sum ([C++](Medium/0015_3Sum.cpp))
 - Generate Parentheses ([C++](Medium/0022_Generate_Parentheses.cpp))
+- Next Permutation ([C++](Medium/0031_Next_Permutation.cpp))
 - Combination Sum ([C++](Medium/0039_Combination_Sum.cpp))
 - Combination Sum II ([C++](Medium/0040_Combination_Sum_II.cpp))
 - Permutations II ([C++](Medium/0047_Permutations_II.cpp))
@@ -171,7 +172,7 @@ Total Solved: 155
 | Difficulty | Count |
 |------------|--------|
 | Easy | 42 |
-| Medium | 99 |
+| Medium | 100 |
 | Hard | 14 |
 
 ---
