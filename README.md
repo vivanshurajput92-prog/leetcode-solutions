@@ -1,6 +1,6 @@
 # LeetCode Solutions
 
-Total Solved: 156
+Total Solved: 157
 
 ## Easy
 
@@ -35,6 +35,7 @@ Total Solved: 156
 - Find the Largest Almost Missing Integer ([C++](Easy/3705_Find_the_Largest_Almost_Missing_Integer.cpp))
 - Unique 3-Digit Even Numbers ([C++](Easy/3799_Unique_3-Digit_Even_Numbers.cpp))
 - Reverse Degree of a String ([C++](Easy/3811_Reverse_Degree_of_a_String.cpp))
+- Minimum Deletions for At Most K Distinct Characters ([C++](Easy/3871_Minimum_Deletions_for_At_Most_K_Distinct_Characters.cpp))
 - Check Divisibility by Digit Sum and Product ([C++](Easy/3918_Check_Divisibility_by_Digit_Sum_and_Product.cpp))
 - Find Missing Elements ([C++](Easy/4107_Find_Missing_Elements.cpp))
 - Minimum Moves to Equal Array Elements III ([C++](Easy/4116_Minimum_Moves_to_Equal_Array_Elements_III.cpp))
@@ -171,7 +172,7 @@ Total Solved: 156
 
 | Difficulty | Count |
 |------------|--------|
-| Easy | 42 |
+| Easy | 43 |
 | Medium | 100 |
 | Hard | 14 |
 
