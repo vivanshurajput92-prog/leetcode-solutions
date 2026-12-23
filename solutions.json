@@ -2041,6 +2041,19 @@
     "path": "Easy/3871_Minimum_Deletions_for_At_Most_K_Distinct_Characters.cpp"
   },
   {
+    "problemId": "2340",
+    "problemTitle": "Total Appeal of A String",
+    "problemSlug": "total-appeal-of-a-string",
+    "difficulty": "Hard",
+    "language": "C++",
+    "extension": "cpp",
+    "runtime": "2 ms",
+    "memory": "13.8 MB",
+    "submissionId": "2223405619",
+    "timestamp": "1798040228",
+    "path": "Hard/2340_Total_Appeal_of_A_String.cpp"
+  },
+  {
     "problemId": "1811",
     "problemTitle": "Fix Names in a Table",
     "problemSlug": "fix-names-in-a-table",
@@ -2071,12 +2084,12 @@
     "problemTitle": "Total Appeal of A String",
     "problemSlug": "total-appeal-of-a-string",
     "difficulty": "Hard",
-    "language": "C++",
-    "extension": "cpp",
-    "runtime": "2 ms",
-    "memory": "13.8 MB",
-    "submissionId": "2223405619",
-    "timestamp": "1798040228",
-    "path": "Hard/2340_Total_Appeal_of_A_String.cpp"
+    "language": "Python",
+    "extension": "py",
+    "runtime": "150 ms",
+    "memory": "15.9 MB",
+    "submissionId": "2223416011",
+    "timestamp": "1798041139",
+    "path": "Hard/2340_Total_Appeal_of_A_String.py"
   }
 ]
