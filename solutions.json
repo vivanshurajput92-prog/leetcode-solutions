@@ -2073,10 +2073,10 @@
     "difficulty": "Hard",
     "language": "C++",
     "extension": "cpp",
-    "runtime": "12 ms",
-    "memory": "22.6 MB",
-    "submissionId": "2223403243",
-    "timestamp": "1798040018",
+    "runtime": "11 ms",
+    "memory": "22.7 MB",
+    "submissionId": "2223403887",
+    "timestamp": "1798040073",
     "path": "Hard/2340_Total_Appeal_of_A_String.cpp"
   }
 ]
