@@ -2086,10 +2086,10 @@
     "difficulty": "Hard",
     "language": "Python",
     "extension": "py",
-    "runtime": "150 ms",
-    "memory": "15.9 MB",
-    "submissionId": "2223416011",
-    "timestamp": "1798041139",
+    "runtime": "123 ms",
+    "memory": "15.8 MB",
+    "submissionId": "2223417819",
+    "timestamp": "1798041288",
     "path": "Hard/2340_Total_Appeal_of_A_String.py"
   }
 ]
