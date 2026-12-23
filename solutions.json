@@ -2028,6 +2028,19 @@
     "path": "Medium/0031_Next_Permutation.cpp"
   },
   {
+    "problemId": "3871",
+    "problemTitle": "Minimum Deletions for At Most K Distinct Characters",
+    "problemSlug": "minimum-deletions-for-at-most-k-distinct-characters",
+    "difficulty": "Easy",
+    "language": "C++",
+    "extension": "cpp",
+    "runtime": "4 ms",
+    "memory": "11.5 MB",
+    "submissionId": "2222284933",
+    "timestamp": "1797915502",
+    "path": "Easy/3871_Minimum_Deletions_for_At_Most_K_Distinct_Characters.cpp"
+  },
+  {
     "problemId": "1811",
     "problemTitle": "Fix Names in a Table",
     "problemSlug": "fix-names-in-a-table",
@@ -2054,16 +2067,16 @@
     "path": "Medium/2388_Replace_Elements_in_an_Array.py"
   },
   {
-    "problemId": "3871",
-    "problemTitle": "Minimum Deletions for At Most K Distinct Characters",
-    "problemSlug": "minimum-deletions-for-at-most-k-distinct-characters",
-    "difficulty": "Easy",
+    "problemId": "2340",
+    "problemTitle": "Total Appeal of A String",
+    "problemSlug": "total-appeal-of-a-string",
+    "difficulty": "Hard",
     "language": "C++",
     "extension": "cpp",
-    "runtime": "4 ms",
-    "memory": "11.5 MB",
-    "submissionId": "2222284933",
-    "timestamp": "1797915502",
-    "path": "Easy/3871_Minimum_Deletions_for_At_Most_K_Distinct_Characters.cpp"
+    "runtime": "12 ms",
+    "memory": "22.6 MB",
+    "submissionId": "2223403243",
+    "timestamp": "1798040018",
+    "path": "Hard/2340_Total_Appeal_of_A_String.cpp"
   }
 ]
