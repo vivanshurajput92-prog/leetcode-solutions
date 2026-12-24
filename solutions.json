@@ -2067,6 +2067,19 @@
     "path": "Medium/0319_Bulb_Switcher.cpp"
   },
   {
+    "problemId": "4504",
+    "problemTitle": "Sum of Subarray Extremum Ratios III",
+    "problemSlug": "sum-of-subarray-extremum-ratios-iii",
+    "difficulty": "Medium",
+    "language": "C++",
+    "extension": "cpp",
+    "runtime": "2 ms",
+    "memory": "168.6 MB",
+    "submissionId": "2223997389",
+    "timestamp": "1798118322",
+    "path": "Medium/4504_Sum_of_Subarray_Extremum_Ratios_III.cpp"
+  },
+  {
     "problemId": "1811",
     "problemTitle": "Fix Names in a Table",
     "problemSlug": "fix-names-in-a-table",
@@ -2119,16 +2132,16 @@
     "path": "Medium/0319_Bulb_Switcher.py"
   },
   {
-    "problemId": "4504",
-    "problemTitle": "Sum of Subarray Extremum Ratios III",
-    "problemSlug": "sum-of-subarray-extremum-ratios-iii",
+    "problemId": "4395",
+    "problemTitle": "Count Good Arrays",
+    "problemSlug": "count-good-arrays",
     "difficulty": "Medium",
     "language": "C++",
     "extension": "cpp",
-    "runtime": "2 ms",
-    "memory": "168.6 MB",
-    "submissionId": "2223997389",
-    "timestamp": "1798118322",
-    "path": "Medium/4504_Sum_of_Subarray_Extremum_Ratios_III.cpp"
+    "runtime": "262 ms",
+    "memory": "110.8 MB",
+    "submissionId": "2224025054",
+    "timestamp": "1798121174",
+    "path": "Medium/4395_Count_Good_Arrays.cpp"
   }
 ]
