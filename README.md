@@ -1,6 +1,6 @@
 # LeetCode Solutions
 
-Total Solved: 160
+Total Solved: 161
 
 ## Easy
 
@@ -145,6 +145,7 @@ Total Solved: 160
 - Construct Uniform Parity Array II ([C++](Medium/4258_Construct_Uniform_Parity_Array_II.cpp))
 - Smallest Stable Index II ([C++](Medium/4285_Smallest_Stable_Index_II.cpp))
 - Count Subarrays With Even Odd Ratio I ([C++](Medium/4323_Count_Subarrays_With_Even_Odd_Ratio_I.cpp))
+- Count Good Arrays ([C++](Medium/4395_Count_Good_Arrays.cpp))
 - Number of Intersecting Interval Pairs II ([C++](Medium/4417_Number_of_Intersecting_Interval_Pairs_II.cpp))
 - Longest Resilient Subarray I ([C++](Medium/4438_Longest_Resilient_Subarray_I.cpp))
 - Count Valid Substrings I ([C++](Medium/4467_Count_Valid_Substrings_I.cpp))
@@ -176,7 +177,7 @@ Total Solved: 160
 | Difficulty | Count |
 |------------|--------|
 | Easy | 43 |
-| Medium | 102 |
+| Medium | 103 |
 | Hard | 15 |
 
 ---
