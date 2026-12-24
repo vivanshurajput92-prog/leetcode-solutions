@@ -2117,5 +2117,18 @@
     "submissionId": "2223971025",
     "timestamp": "1798115171",
     "path": "Medium/0319_Bulb_Switcher.py"
+  },
+  {
+    "problemId": "4504",
+    "problemTitle": "Sum of Subarray Extremum Ratios III",
+    "problemSlug": "sum-of-subarray-extremum-ratios-iii",
+    "difficulty": "Medium",
+    "language": "C++",
+    "extension": "cpp",
+    "runtime": "2 ms",
+    "memory": "168.6 MB",
+    "submissionId": "2223997389",
+    "timestamp": "1798118322",
+    "path": "Medium/4504_Sum_of_Subarray_Extremum_Ratios_III.cpp"
   }
 ]
