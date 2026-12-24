@@ -1,6 +1,6 @@
 # LeetCode Solutions
 
-Total Solved: 158
+Total Solved: 159
 
 ## Easy
 
@@ -76,6 +76,7 @@ Total Solved: 158
 - Product of Array Except Self ([C++](Medium/0238_Product_of_Array_Except_Self.cpp))
 - Search a 2D Matrix II ([C++](Medium/0240_Search_a_2D_Matrix_II.cpp))
 - Find the Duplicate Number ([C++](Medium/0287_Find_the_Duplicate_Number.cpp))
+- Bulb Switcher ([C++](Medium/0319_Bulb_Switcher.cpp))
 - House Robber III ([C++](Medium/0337_House_Robber_III.cpp))
 - Water and Jug Problem ([C++](Medium/0365_Water_and_Jug_Problem.cpp))
 - Wiggle Subsequence ([C++](Medium/0376_Wiggle_Subsequence.cpp))
@@ -174,7 +175,7 @@ Total Solved: 158
 | Difficulty | Count |
 |------------|--------|
 | Easy | 43 |
-| Medium | 100 |
+| Medium | 101 |
 | Hard | 15 |
 
 ---
