@@ -2091,5 +2091,18 @@
     "submissionId": "2223417819",
     "timestamp": "1798041288",
     "path": "Hard/2340_Total_Appeal_of_A_String.py"
+  },
+  {
+    "problemId": "319",
+    "problemTitle": "Bulb Switcher",
+    "problemSlug": "bulb-switcher",
+    "difficulty": "Medium",
+    "language": "C++",
+    "extension": "cpp",
+    "runtime": "0 ms",
+    "memory": "7.9 MB",
+    "submissionId": "2223967643",
+    "timestamp": "1798114713",
+    "path": "Medium/0319_Bulb_Switcher.cpp"
   }
 ]
