@@ -2054,6 +2054,19 @@
     "path": "Hard/2340_Total_Appeal_of_A_String.cpp"
   },
   {
+    "problemId": "319",
+    "problemTitle": "Bulb Switcher",
+    "problemSlug": "bulb-switcher",
+    "difficulty": "Medium",
+    "language": "C++",
+    "extension": "cpp",
+    "runtime": "0 ms",
+    "memory": "7.9 MB",
+    "submissionId": "2223967643",
+    "timestamp": "1798114713",
+    "path": "Medium/0319_Bulb_Switcher.cpp"
+  },
+  {
     "problemId": "1811",
     "problemTitle": "Fix Names in a Table",
     "problemSlug": "fix-names-in-a-table",
@@ -2097,12 +2110,12 @@
     "problemTitle": "Bulb Switcher",
     "problemSlug": "bulb-switcher",
     "difficulty": "Medium",
-    "language": "C++",
-    "extension": "cpp",
+    "language": "Python",
+    "extension": "py",
     "runtime": "0 ms",
-    "memory": "7.9 MB",
-    "submissionId": "2223967643",
-    "timestamp": "1798114713",
-    "path": "Medium/0319_Bulb_Switcher.cpp"
+    "memory": "12.2 MB",
+    "submissionId": "2223971025",
+    "timestamp": "1798115171",
+    "path": "Medium/0319_Bulb_Switcher.py"
   }
 ]
