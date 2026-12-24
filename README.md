@@ -1,6 +1,6 @@
 # LeetCode Solutions
 
-Total Solved: 159
+Total Solved: 160
 
 ## Easy
 
@@ -151,6 +151,7 @@ Total Solved: 159
 - Count Valid Substrings II ([C++](Medium/4468_Count_Valid_Substrings_II.cpp))
 - Minimum Operations to Make Array Palindromic ([C++](Medium/4470_Minimum_Operations_to_Make_Array_Palindromic.cpp))
 - Count Subarrays With Exactly Two Equal Endpoints ([C++](Medium/4489_Count_Subarrays_With_Exactly_Two_Equal_Endpoints.cpp))
+- Sum of Subarray Extremum Ratios III ([C++](Medium/4504_Sum_of_Subarray_Extremum_Ratios_III.cpp))
 
 ## Hard
 
@@ -175,7 +176,7 @@ Total Solved: 159
 | Difficulty | Count |
 |------------|--------|
 | Easy | 43 |
-| Medium | 101 |
+| Medium | 102 |
 | Hard | 15 |
 
 ---
