@@ -2156,5 +2156,18 @@
     "submissionId": "2224030602",
     "timestamp": "1798121712",
     "path": "Medium/4395_Count_Good_Arrays.py"
+  },
+  {
+    "problemId": "4203",
+    "problemTitle": "Count of Unfinished Tasks After Each Shift",
+    "problemSlug": "count-of-unfinished-tasks-after-each-shift",
+    "difficulty": "Medium",
+    "language": "C++",
+    "extension": "cpp",
+    "runtime": "26 ms",
+    "memory": "162.4 MB",
+    "submissionId": "2224455229",
+    "timestamp": "1798189150",
+    "path": "Medium/4203_Count_of_Unfinished_Tasks_After_Each_Shift.cpp"
   }
 ]
