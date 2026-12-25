@@ -1,6 +1,6 @@
 # LeetCode Solutions
 
-Total Solved: 161
+Total Solved: 162
 
 ## Easy
 
@@ -139,6 +139,7 @@ Total Solved: 161
 - Shortest Path With At Most K Consecutive Identical Characters ([C++](Medium/4104_Shortest_Path_With_At_Most_K_Consecutive_Identical_Characters.cpp))
 - Minimum Cost to Acquire Required Items ([C++](Medium/4147_Minimum_Cost_to_Acquire_Required_Items.cpp))
 - Minimum Operations to Sort a Permutation ([C++](Medium/4184_Minimum_Operations_to_Sort_a_Permutation.cpp))
+- Count of Unfinished Tasks After Each Shift ([C++](Medium/4203_Count_of_Unfinished_Tasks_After_Each_Shift.cpp))
 - Minimum XOR Path in a Grid ([C++](Medium/4205_Minimum_XOR_Path_in_a_Grid.cpp))
 - Minimum Operations to Sort a String ([C++](Medium/4220_Minimum_Operations_to_Sort_a_String.cpp))
 - Longest Arithmetic Sequence After Changing At Most One Element ([C++](Medium/4230_Longest_Arithmetic_Sequence_After_Changing_At_Most_One_Element.cpp))
@@ -177,7 +178,7 @@ Total Solved: 161
 | Difficulty | Count |
 |------------|--------|
 | Easy | 43 |
-| Medium | 103 |
+| Medium | 104 |
 | Hard | 15 |
 
 ---
