@@ -1,6 +1,6 @@
 # LeetCode Solutions
 
-Total Solved: 162
+Total Solved: 163
 
 ## Easy
 
@@ -39,6 +39,7 @@ Total Solved: 162
 - Check Divisibility by Digit Sum and Product ([C++](Easy/3918_Check_Divisibility_by_Digit_Sum_and_Product.cpp))
 - Find Missing Elements ([C++](Easy/4107_Find_Missing_Elements.cpp))
 - Minimum Moves to Equal Array Elements III ([C++](Easy/4116_Minimum_Moves_to_Equal_Array_Elements_III.cpp))
+- Toggle Light Bulbs ([C++](Easy/4212_Toggle_Light_Bulbs.cpp))
 - Count Commas in Range ([C++](Easy/4245_Count_Commas_in_Range.cpp))
 - Construct Uniform Parity Array I ([C++](Easy/4256_Construct_Uniform_Parity_Array_I.cpp))
 - First Matching Character From Both Ends ([C++](Easy/4264_First_Matching_Character_From_Both_Ends.cpp))
@@ -177,7 +178,7 @@ Total Solved: 162
 
 | Difficulty | Count |
 |------------|--------|
-| Easy | 43 |
+| Easy | 44 |
 | Medium | 104 |
 | Hard | 15 |
 
