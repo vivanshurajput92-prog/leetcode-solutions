@@ -2093,6 +2093,19 @@
     "path": "Medium/4395_Count_Good_Arrays.cpp"
   },
   {
+    "problemId": "4203",
+    "problemTitle": "Count of Unfinished Tasks After Each Shift",
+    "problemSlug": "count-of-unfinished-tasks-after-each-shift",
+    "difficulty": "Medium",
+    "language": "C++",
+    "extension": "cpp",
+    "runtime": "26 ms",
+    "memory": "162.4 MB",
+    "submissionId": "2224455229",
+    "timestamp": "1798189150",
+    "path": "Medium/4203_Count_of_Unfinished_Tasks_After_Each_Shift.cpp"
+  },
+  {
     "problemId": "1811",
     "problemTitle": "Fix Names in a Table",
     "problemSlug": "fix-names-in-a-table",
@@ -2158,16 +2171,16 @@
     "path": "Medium/4395_Count_Good_Arrays.py"
   },
   {
-    "problemId": "4203",
-    "problemTitle": "Count of Unfinished Tasks After Each Shift",
-    "problemSlug": "count-of-unfinished-tasks-after-each-shift",
-    "difficulty": "Medium",
+    "problemId": "4212",
+    "problemTitle": "Toggle Light Bulbs",
+    "problemSlug": "toggle-light-bulbs",
+    "difficulty": "Easy",
     "language": "C++",
     "extension": "cpp",
-    "runtime": "26 ms",
-    "memory": "162.4 MB",
-    "submissionId": "2224455229",
-    "timestamp": "1798189150",
-    "path": "Medium/4203_Count_of_Unfinished_Tasks_After_Each_Shift.cpp"
+    "runtime": "3 ms",
+    "memory": "33.6 MB",
+    "submissionId": "2225013646",
+    "timestamp": "1798270651",
+    "path": "Easy/4212_Toggle_Light_Bulbs.cpp"
   }
 ]
