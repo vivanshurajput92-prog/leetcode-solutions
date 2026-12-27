@@ -1,6 +1,6 @@
 # LeetCode Solutions
 
-Total Solved: 163
+Total Solved: 164
 
 ## Easy
 
@@ -43,6 +43,7 @@ Total Solved: 163
 - Count Commas in Range ([C++](Easy/4245_Count_Commas_in_Range.cpp))
 - Construct Uniform Parity Array I ([C++](Easy/4256_Construct_Uniform_Parity_Array_I.cpp))
 - First Matching Character From Both Ends ([C++](Easy/4264_First_Matching_Character_From_Both_Ends.cpp))
+- Traffic Signal Color ([C++](Easy/4275_Traffic_Signal_Color.cpp))
 - Smallest Stable Index I ([C++](Easy/4284_Smallest_Stable_Index_I.cpp))
 - Create Grid With Exactly One Path ([C++](Easy/4342_Create_Grid_With_Exactly_One_Path.cpp))
 - Maximize Pair Strength Using GCD ([C++](Easy/4371_Maximize_Pair_Strength_Using_GCD.cpp))
@@ -178,7 +179,7 @@ Total Solved: 163
 
 | Difficulty | Count |
 |------------|--------|
-| Easy | 44 |
+| Easy | 45 |
 | Medium | 104 |
 | Hard | 15 |
 
