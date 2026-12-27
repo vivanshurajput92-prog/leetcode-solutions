@@ -2106,6 +2106,19 @@
     "path": "Medium/4203_Count_of_Unfinished_Tasks_After_Each_Shift.cpp"
   },
   {
+    "problemId": "4212",
+    "problemTitle": "Toggle Light Bulbs",
+    "problemSlug": "toggle-light-bulbs",
+    "difficulty": "Easy",
+    "language": "C++",
+    "extension": "cpp",
+    "runtime": "3 ms",
+    "memory": "33.6 MB",
+    "submissionId": "2225013646",
+    "timestamp": "1798270651",
+    "path": "Easy/4212_Toggle_Light_Bulbs.cpp"
+  },
+  {
     "problemId": "1811",
     "problemTitle": "Fix Names in a Table",
     "problemSlug": "fix-names-in-a-table",
@@ -2171,16 +2184,16 @@
     "path": "Medium/4395_Count_Good_Arrays.py"
   },
   {
-    "problemId": "4212",
-    "problemTitle": "Toggle Light Bulbs",
-    "problemSlug": "toggle-light-bulbs",
+    "problemId": "4275",
+    "problemTitle": "Traffic Signal Color",
+    "problemSlug": "traffic-signal-color",
     "difficulty": "Easy",
     "language": "C++",
     "extension": "cpp",
-    "runtime": "3 ms",
-    "memory": "33.6 MB",
-    "submissionId": "2225013646",
-    "timestamp": "1798270651",
-    "path": "Easy/4212_Toggle_Light_Bulbs.cpp"
+    "runtime": "0 ms",
+    "memory": "7.9 MB",
+    "submissionId": "2225795028",
+    "timestamp": "1798361012",
+    "path": "Easy/4275_Traffic_Signal_Color.cpp"
   }
 ]
