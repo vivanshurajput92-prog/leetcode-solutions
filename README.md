@@ -1,6 +1,6 @@
 # LeetCode Solutions
 
-Total Solved: 165
+Total Solved: 166
 
 ## Easy
 
@@ -148,6 +148,7 @@ Total Solved: 165
 - Construct Uniform Parity Array II ([C++](Medium/4258_Construct_Uniform_Parity_Array_II.cpp))
 - Smallest Stable Index II ([C++](Medium/4285_Smallest_Stable_Index_II.cpp))
 - Count Subarrays With Even Odd Ratio I ([C++](Medium/4323_Count_Subarrays_With_Even_Odd_Ratio_I.cpp))
+- Minimum Lights to Illuminate a Road ([C++](Medium/4330_Minimum_Lights_to_Illuminate_a_Road.cpp))
 - Count Good Arrays ([C++](Medium/4395_Count_Good_Arrays.cpp), [Python](Medium/4395_Count_Good_Arrays.py))
 - Number of Intersecting Interval Pairs II ([C++](Medium/4417_Number_of_Intersecting_Interval_Pairs_II.cpp))
 - Longest Resilient Subarray I ([C++](Medium/4438_Longest_Resilient_Subarray_I.cpp))
@@ -181,7 +182,7 @@ Total Solved: 165
 | Difficulty | Count |
 |------------|--------|
 | Easy | 45 |
-| Medium | 105 |
+| Medium | 106 |
 | Hard | 15 |
 
 ---
