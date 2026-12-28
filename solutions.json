@@ -2132,6 +2132,19 @@
     "path": "Easy/4275_Traffic_Signal_Color.cpp"
   },
   {
+    "problemId": "4490",
+    "problemTitle": "Permutation Difference Between Two Strings II",
+    "problemSlug": "permutation-difference-between-two-strings-ii",
+    "difficulty": "Medium",
+    "language": "C++",
+    "extension": "cpp",
+    "runtime": "97 ms",
+    "memory": "109.7 MB",
+    "submissionId": "2225819311",
+    "timestamp": "1798363763",
+    "path": "Medium/4490_Permutation_Difference_Between_Two_Strings_II.cpp"
+  },
+  {
     "problemId": "1811",
     "problemTitle": "Fix Names in a Table",
     "problemSlug": "fix-names-in-a-table",
@@ -2197,16 +2210,16 @@
     "path": "Medium/4395_Count_Good_Arrays.py"
   },
   {
-    "problemId": "4490",
-    "problemTitle": "Permutation Difference Between Two Strings II",
-    "problemSlug": "permutation-difference-between-two-strings-ii",
+    "problemId": "4330",
+    "problemTitle": "Minimum Lights to Illuminate a Road",
+    "problemSlug": "minimum-lights-to-illuminate-a-road",
     "difficulty": "Medium",
     "language": "C++",
     "extension": "cpp",
-    "runtime": "97 ms",
-    "memory": "109.7 MB",
-    "submissionId": "2225819311",
-    "timestamp": "1798363763",
-    "path": "Medium/4490_Permutation_Difference_Between_Two_Strings_II.cpp"
+    "runtime": "16 ms",
+    "memory": "277.7 MB",
+    "submissionId": "2226495231",
+    "timestamp": "1798448643",
+    "path": "Medium/4330_Minimum_Lights_to_Illuminate_a_Road.cpp"
   }
 ]
