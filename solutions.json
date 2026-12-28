@@ -2229,10 +2229,10 @@
     "difficulty": "Medium",
     "language": "C++",
     "extension": "cpp",
-    "runtime": "1181 ms",
-    "memory": "346.6 MB",
-    "submissionId": "2226830966",
-    "timestamp": "1798477690",
+    "runtime": "1202 ms",
+    "memory": "346.5 MB",
+    "submissionId": "2226831108",
+    "timestamp": "1798477700",
     "path": "Medium/4374_Longest_Subarray_Divisible_by_K_with_At_Most_One_Negation_I.cpp"
   }
 ]
