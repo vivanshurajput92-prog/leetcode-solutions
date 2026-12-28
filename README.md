@@ -1,6 +1,6 @@
 # LeetCode Solutions
 
-Total Solved: 166
+Total Solved: 167
 
 ## Easy
 
@@ -149,6 +149,7 @@ Total Solved: 166
 - Smallest Stable Index II ([C++](Medium/4285_Smallest_Stable_Index_II.cpp))
 - Count Subarrays With Even Odd Ratio I ([C++](Medium/4323_Count_Subarrays_With_Even_Odd_Ratio_I.cpp))
 - Minimum Lights to Illuminate a Road ([C++](Medium/4330_Minimum_Lights_to_Illuminate_a_Road.cpp))
+- Longest Subarray Divisible by K with At Most One Negation I ([C++](Medium/4374_Longest_Subarray_Divisible_by_K_with_At_Most_One_Negation_I.cpp))
 - Count Good Arrays ([C++](Medium/4395_Count_Good_Arrays.cpp), [Python](Medium/4395_Count_Good_Arrays.py))
 - Number of Intersecting Interval Pairs II ([C++](Medium/4417_Number_of_Intersecting_Interval_Pairs_II.cpp))
 - Longest Resilient Subarray I ([C++](Medium/4438_Longest_Resilient_Subarray_I.cpp))
@@ -182,7 +183,7 @@ Total Solved: 166
 | Difficulty | Count |
 |------------|--------|
 | Easy | 45 |
-| Medium | 106 |
+| Medium | 107 |
 | Hard | 15 |
 
 ---
