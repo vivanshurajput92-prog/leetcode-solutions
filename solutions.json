@@ -2145,6 +2145,19 @@
     "path": "Medium/4490_Permutation_Difference_Between_Two_Strings_II.cpp"
   },
   {
+    "problemId": "4330",
+    "problemTitle": "Minimum Lights to Illuminate a Road",
+    "problemSlug": "minimum-lights-to-illuminate-a-road",
+    "difficulty": "Medium",
+    "language": "C++",
+    "extension": "cpp",
+    "runtime": "16 ms",
+    "memory": "277.7 MB",
+    "submissionId": "2226495231",
+    "timestamp": "1798448643",
+    "path": "Medium/4330_Minimum_Lights_to_Illuminate_a_Road.cpp"
+  },
+  {
     "problemId": "1811",
     "problemTitle": "Fix Names in a Table",
     "problemSlug": "fix-names-in-a-table",
@@ -2210,16 +2223,16 @@
     "path": "Medium/4395_Count_Good_Arrays.py"
   },
   {
-    "problemId": "4330",
-    "problemTitle": "Minimum Lights to Illuminate a Road",
-    "problemSlug": "minimum-lights-to-illuminate-a-road",
+    "problemId": "4374",
+    "problemTitle": "Longest Subarray Divisible by K with At Most One Negation I",
+    "problemSlug": "longest-subarray-divisible-by-k-with-at-most-one-negation-i",
     "difficulty": "Medium",
     "language": "C++",
     "extension": "cpp",
-    "runtime": "16 ms",
-    "memory": "277.7 MB",
-    "submissionId": "2226495231",
-    "timestamp": "1798448643",
-    "path": "Medium/4330_Minimum_Lights_to_Illuminate_a_Road.cpp"
+    "runtime": "1181 ms",
+    "memory": "346.6 MB",
+    "submissionId": "2226830966",
+    "timestamp": "1798477690",
+    "path": "Medium/4374_Longest_Subarray_Divisible_by_K_with_At_Most_One_Negation_I.cpp"
   }
 ]
