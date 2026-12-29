@@ -2268,10 +2268,10 @@
     "difficulty": "Medium",
     "language": "C++",
     "extension": "cpp",
-    "runtime": "628 ms",
-    "memory": "31.7 MB",
-    "submissionId": "2227500964",
-    "timestamp": "1798556980",
+    "runtime": "4 ms",
+    "memory": "34.6 MB",
+    "submissionId": "2227504325",
+    "timestamp": "1798557264",
     "path": "Medium/1738_Maximal_Network_Rank.cpp"
   }
 ]
