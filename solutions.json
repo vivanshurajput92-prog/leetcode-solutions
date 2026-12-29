@@ -2197,6 +2197,19 @@
     "path": "Medium/1661_Minimum_Number_of_Vertices_to_Reach_All_Nodes.cpp"
   },
   {
+    "problemId": "1738",
+    "problemTitle": "Maximal Network Rank",
+    "problemSlug": "maximal-network-rank",
+    "difficulty": "Medium",
+    "language": "C++",
+    "extension": "cpp",
+    "runtime": "4 ms",
+    "memory": "34.6 MB",
+    "submissionId": "2227504325",
+    "timestamp": "1798557264",
+    "path": "Medium/1738_Maximal_Network_Rank.cpp"
+  },
+  {
     "problemId": "1811",
     "problemTitle": "Fix Names in a Table",
     "problemSlug": "fix-names-in-a-table",
@@ -2262,16 +2275,16 @@
     "path": "Medium/4395_Count_Good_Arrays.py"
   },
   {
-    "problemId": "1738",
-    "problemTitle": "Maximal Network Rank",
-    "problemSlug": "maximal-network-rank",
+    "problemId": "1912",
+    "problemTitle": "Number of Restricted Paths From First to Last Node",
+    "problemSlug": "number-of-restricted-paths-from-first-to-last-node",
     "difficulty": "Medium",
     "language": "C++",
     "extension": "cpp",
-    "runtime": "4 ms",
-    "memory": "34.6 MB",
-    "submissionId": "2227504325",
-    "timestamp": "1798557264",
-    "path": "Medium/1738_Maximal_Network_Rank.cpp"
+    "runtime": "152 ms",
+    "memory": "165.7 MB",
+    "submissionId": "2227548593",
+    "timestamp": "1798560775",
+    "path": "Medium/1912_Number_of_Restricted_Paths_From_First_to_Last_Node.cpp"
   }
 ]
