@@ -3,8 +3,8 @@
  * Problem ID: 922
  * Difficulty: Medium
  * Language: C++
- * Runtime: 33 ms
- * Memory: 69.2 MB
+ * Runtime: 38 ms
+ * Memory: 69.1 MB
  * Synced From: LeetCode
  * Date: 2026-12-29
  */
@@ -18,23 +18,20 @@ public:
             adj[p[1]-1].push_back(p[0]-1);
         }
         vector<int> color(n,-1);
-        vector<int> vis(n,0);
         for(int i=0;i<n;i++){
-            if(vis[i] == 1) continue;
+            if(color[i] != -1) continue;
             queue<int> q;
             q.push(i);
             color[i] = 0;
-            vis[i] = 1;
             while(!q.empty()){
                 int node = q.front();
                 q.pop();
                 for(auto &child : adj[node]){
-                    if(vis[child] == 1){
+                    if(color[child] != -1){
                         if(color[child] == color[node]) return false;
                         else continue;
                     }
                     else{
-                        vis[child] = 1;
                         q.push(child);
                         color[child] = (color[node] == 0 ? 1 : 0);
                     }
