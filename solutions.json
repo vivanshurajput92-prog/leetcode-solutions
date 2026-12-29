@@ -2171,6 +2171,19 @@
     "path": "Medium/4374_Longest_Subarray_Divisible_by_K_with_At_Most_One_Negation_I.cpp"
   },
   {
+    "problemId": "922",
+    "problemTitle": "Possible Bipartition",
+    "problemSlug": "possible-bipartition",
+    "difficulty": "Medium",
+    "language": "C++",
+    "extension": "cpp",
+    "runtime": "38 ms",
+    "memory": "69.1 MB",
+    "submissionId": "2227340655",
+    "timestamp": "1798541430",
+    "path": "Medium/0922_Possible_Bipartition.cpp"
+  },
+  {
     "problemId": "1811",
     "problemTitle": "Fix Names in a Table",
     "problemSlug": "fix-names-in-a-table",
@@ -2236,16 +2249,16 @@
     "path": "Medium/4395_Count_Good_Arrays.py"
   },
   {
-    "problemId": "922",
-    "problemTitle": "Possible Bipartition",
-    "problemSlug": "possible-bipartition",
+    "problemId": "1661",
+    "problemTitle": "Minimum Number of Vertices to Reach All Nodes",
+    "problemSlug": "minimum-number-of-vertices-to-reach-all-nodes",
     "difficulty": "Medium",
     "language": "C++",
     "extension": "cpp",
-    "runtime": "38 ms",
-    "memory": "69.1 MB",
-    "submissionId": "2227340655",
-    "timestamp": "1798541430",
-    "path": "Medium/0922_Possible_Bipartition.cpp"
+    "runtime": "2 ms",
+    "memory": "99 MB",
+    "submissionId": "2227494776",
+    "timestamp": "1798556469",
+    "path": "Medium/1661_Minimum_Number_of_Vertices_to_Reach_All_Nodes.cpp"
   }
 ]
