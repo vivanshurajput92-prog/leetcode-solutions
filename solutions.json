@@ -2158,6 +2158,19 @@
     "path": "Medium/4330_Minimum_Lights_to_Illuminate_a_Road.cpp"
   },
   {
+    "problemId": "4374",
+    "problemTitle": "Longest Subarray Divisible by K with At Most One Negation I",
+    "problemSlug": "longest-subarray-divisible-by-k-with-at-most-one-negation-i",
+    "difficulty": "Medium",
+    "language": "C++",
+    "extension": "cpp",
+    "runtime": "1202 ms",
+    "memory": "346.5 MB",
+    "submissionId": "2226831108",
+    "timestamp": "1798477700",
+    "path": "Medium/4374_Longest_Subarray_Divisible_by_K_with_At_Most_One_Negation_I.cpp"
+  },
+  {
     "problemId": "1811",
     "problemTitle": "Fix Names in a Table",
     "problemSlug": "fix-names-in-a-table",
@@ -2223,16 +2236,16 @@
     "path": "Medium/4395_Count_Good_Arrays.py"
   },
   {
-    "problemId": "4374",
-    "problemTitle": "Longest Subarray Divisible by K with At Most One Negation I",
-    "problemSlug": "longest-subarray-divisible-by-k-with-at-most-one-negation-i",
+    "problemId": "922",
+    "problemTitle": "Possible Bipartition",
+    "problemSlug": "possible-bipartition",
     "difficulty": "Medium",
     "language": "C++",
     "extension": "cpp",
-    "runtime": "1202 ms",
-    "memory": "346.5 MB",
-    "submissionId": "2226831108",
-    "timestamp": "1798477700",
-    "path": "Medium/4374_Longest_Subarray_Divisible_by_K_with_At_Most_One_Negation_I.cpp"
+    "runtime": "33 ms",
+    "memory": "69.2 MB",
+    "submissionId": "2227339056",
+    "timestamp": "1798541259",
+    "path": "Medium/0922_Possible_Bipartition.cpp"
   }
 ]
