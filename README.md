@@ -1,6 +1,6 @@
 # LeetCode Solutions
 
-Total Solved: 169
+Total Solved: 170
 
 ## Easy
 
@@ -109,6 +109,7 @@ Total Solved: 169
 - Minimum Insertions to Balance a Parentheses String ([C++](Medium/1648_Minimum_Insertions_to_Balance_a_Parentheses_String.cpp))
 - Minimum Number of Vertices to Reach All Nodes ([C++](Medium/1661_Minimum_Number_of_Vertices_to_Reach_All_Nodes.cpp))
 - Min Cost to Connect All Points ([C++](Medium/1706_Min_Cost_to_Connect_All_Points.cpp))
+- Maximal Network Rank ([C++](Medium/1738_Maximal_Network_Rank.cpp))
 - Sum Game ([C++](Medium/2039_Sum_Game.cpp))
 - Find All Groups of Farmland ([C++](Medium/2103_Find_All_Groups_of_Farmland.cpp))
 - Stone Game IX ([C++](Medium/2156_Stone_Game_IX.cpp))
@@ -185,7 +186,7 @@ Total Solved: 169
 | Difficulty | Count |
 |------------|--------|
 | Easy | 45 |
-| Medium | 109 |
+| Medium | 110 |
 | Hard | 15 |
 
 ---
