@@ -2242,10 +2242,10 @@
     "difficulty": "Medium",
     "language": "C++",
     "extension": "cpp",
-    "runtime": "33 ms",
-    "memory": "69.2 MB",
-    "submissionId": "2227339056",
-    "timestamp": "1798541259",
+    "runtime": "38 ms",
+    "memory": "69.1 MB",
+    "submissionId": "2227340655",
+    "timestamp": "1798541430",
     "path": "Medium/0922_Possible_Bipartition.cpp"
   }
 ]
