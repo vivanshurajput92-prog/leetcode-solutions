@@ -2249,6 +2249,19 @@
     "path": "Medium/4396_Earliest_Signal_Activation_Times.cpp"
   },
   {
+    "problemId": "4437",
+    "problemTitle": "Minimum Cost to Make All Array Elements Equal",
+    "problemSlug": "minimum-cost-to-make-all-array-elements-equal",
+    "difficulty": "Medium",
+    "language": "C++",
+    "extension": "cpp",
+    "runtime": "125 ms",
+    "memory": "236.1 MB",
+    "submissionId": "2228025896",
+    "timestamp": "1798621564",
+    "path": "Medium/4437_Minimum_Cost_to_Make_All_Array_Elements_Equal.cpp"
+  },
+  {
     "problemId": "1811",
     "problemTitle": "Fix Names in a Table",
     "problemSlug": "fix-names-in-a-table",
@@ -2314,16 +2327,16 @@
     "path": "Medium/4395_Count_Good_Arrays.py"
   },
   {
-    "problemId": "4437",
-    "problemTitle": "Minimum Cost to Make All Array Elements Equal",
-    "problemSlug": "minimum-cost-to-make-all-array-elements-equal",
+    "problemId": "400",
+    "problemTitle": "Nth Digit",
+    "problemSlug": "nth-digit",
     "difficulty": "Medium",
     "language": "C++",
     "extension": "cpp",
-    "runtime": "125 ms",
-    "memory": "236.1 MB",
-    "submissionId": "2228025896",
-    "timestamp": "1798621564",
-    "path": "Medium/4437_Minimum_Cost_to_Make_All_Array_Elements_Equal.cpp"
+    "runtime": "1 ms",
+    "memory": "8.1 MB",
+    "submissionId": "2228058709",
+    "timestamp": "1798624502",
+    "path": "Medium/0400_Nth_Digit.cpp"
   }
 ]
