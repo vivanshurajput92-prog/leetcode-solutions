@@ -1,6 +1,6 @@
 # LeetCode Solutions
 
-Total Solved: 172
+Total Solved: 173
 
 ## Easy
 
@@ -156,6 +156,7 @@ Total Solved: 172
 - Minimum Lights to Illuminate a Road ([C++](Medium/4330_Minimum_Lights_to_Illuminate_a_Road.cpp))
 - Longest Subarray Divisible by K with At Most One Negation I ([C++](Medium/4374_Longest_Subarray_Divisible_by_K_with_At_Most_One_Negation_I.cpp))
 - Count Good Arrays ([C++](Medium/4395_Count_Good_Arrays.cpp), [Python](Medium/4395_Count_Good_Arrays.py))
+- Earliest Signal Activation Times ([C++](Medium/4396_Earliest_Signal_Activation_Times.cpp))
 - Number of Intersecting Interval Pairs II ([C++](Medium/4417_Number_of_Intersecting_Interval_Pairs_II.cpp))
 - Longest Resilient Subarray I ([C++](Medium/4438_Longest_Resilient_Subarray_I.cpp))
 - Count Valid Substrings I ([C++](Medium/4467_Count_Valid_Substrings_I.cpp))
@@ -188,7 +189,7 @@ Total Solved: 172
 | Difficulty | Count |
 |------------|--------|
 | Easy | 46 |
-| Medium | 111 |
+| Medium | 112 |
 | Hard | 15 |
 
 ---
