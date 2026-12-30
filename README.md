@@ -1,6 +1,6 @@
 # LeetCode Solutions
 
-Total Solved: 171
+Total Solved: 172
 
 ## Easy
 
@@ -22,6 +22,7 @@ Total Solved: 171
 - Fix Names in a Table ([Pandas](Easy/1811_Fix_Names_in_a_Table.txt))
 - Replace All Digits with Characters ([C++](Easy/1954_Replace_All_Digits_with_Characters.cpp))
 - Check If String Is a Prefix of Array ([C++](Easy/2093_Check_If_String_Is_a_Prefix_of_Array.cpp))
+- Kth Distinct String in an Array ([C++](Easy/2163_Kth_Distinct_String_in_an_Array.cpp))
 - Find Target Indices After Sorting Array ([C++](Easy/2210_Find_Target_Indices_After_Sorting_Array.cpp))
 - Check if All A's Appears Before All B's ([C++](Easy/2243_Check_if_All_As_Appears_Before_All_Bs.cpp))
 - Calculate Digit Sum of a String ([C++](Easy/2361_Calculate_Digit_Sum_of_a_String.cpp))
@@ -186,7 +187,7 @@ Total Solved: 171
 
 | Difficulty | Count |
 |------------|--------|
-| Easy | 45 |
+| Easy | 46 |
 | Medium | 111 |
 | Hard | 15 |
 
