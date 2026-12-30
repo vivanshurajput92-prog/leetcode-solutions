@@ -2223,6 +2223,19 @@
     "path": "Medium/1912_Number_of_Restricted_Paths_From_First_to_Last_Node.cpp"
   },
   {
+    "problemId": "2163",
+    "problemTitle": "Kth Distinct String in an Array",
+    "problemSlug": "kth-distinct-string-in-an-array",
+    "difficulty": "Easy",
+    "language": "C++",
+    "extension": "cpp",
+    "runtime": "21 ms",
+    "memory": "24.9 MB",
+    "submissionId": "2227946461",
+    "timestamp": "1798613959",
+    "path": "Easy/2163_Kth_Distinct_String_in_an_Array.cpp"
+  },
+  {
     "problemId": "1811",
     "problemTitle": "Fix Names in a Table",
     "problemSlug": "fix-names-in-a-table",
@@ -2288,16 +2301,16 @@
     "path": "Medium/4395_Count_Good_Arrays.py"
   },
   {
-    "problemId": "2163",
-    "problemTitle": "Kth Distinct String in an Array",
-    "problemSlug": "kth-distinct-string-in-an-array",
-    "difficulty": "Easy",
+    "problemId": "4396",
+    "problemTitle": "Earliest Signal Activation Times",
+    "problemSlug": "earliest-signal-activation-times",
+    "difficulty": "Medium",
     "language": "C++",
     "extension": "cpp",
-    "runtime": "21 ms",
-    "memory": "24.9 MB",
-    "submissionId": "2227946461",
-    "timestamp": "1798613959",
-    "path": "Easy/2163_Kth_Distinct_String_in_an_Array.cpp"
+    "runtime": "417 ms",
+    "memory": "418.5 MB",
+    "submissionId": "2227991601",
+    "timestamp": "1798618318",
+    "path": "Medium/4396_Earliest_Signal_Activation_Times.cpp"
   }
 ]
