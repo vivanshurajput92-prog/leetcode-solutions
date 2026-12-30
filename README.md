@@ -1,6 +1,6 @@
 # LeetCode Solutions
 
-Total Solved: 174
+Total Solved: 175
 
 ## Easy
 
@@ -84,6 +84,7 @@ Total Solved: 174
 - Water and Jug Problem ([C++](Medium/0365_Water_and_Jug_Problem.cpp))
 - Wiggle Subsequence ([C++](Medium/0376_Wiggle_Subsequence.cpp))
 - Combination Sum IV ([C++](Medium/0377_Combination_Sum_IV.cpp))
+- Nth Digit ([C++](Medium/0400_Nth_Digit.cpp))
 - Find Right Interval ([C++](Medium/0436_Find_Right_Interval.cpp))
 - Minimum Moves to Equal Array Elements ([C++](Medium/0453_Minimum_Moves_to_Equal_Array_Elements.cpp))
 - Minimum Moves to Equal Array Elements II ([C++](Medium/0462_Minimum_Moves_to_Equal_Array_Elements_II.cpp))
@@ -190,7 +191,7 @@ Total Solved: 174
 | Difficulty | Count |
 |------------|--------|
 | Easy | 46 |
-| Medium | 113 |
+| Medium | 114 |
 | Hard | 15 |
 
 ---
