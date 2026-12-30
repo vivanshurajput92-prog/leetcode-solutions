@@ -2236,6 +2236,19 @@
     "path": "Easy/2163_Kth_Distinct_String_in_an_Array.cpp"
   },
   {
+    "problemId": "4396",
+    "problemTitle": "Earliest Signal Activation Times",
+    "problemSlug": "earliest-signal-activation-times",
+    "difficulty": "Medium",
+    "language": "C++",
+    "extension": "cpp",
+    "runtime": "417 ms",
+    "memory": "418.5 MB",
+    "submissionId": "2227991601",
+    "timestamp": "1798618318",
+    "path": "Medium/4396_Earliest_Signal_Activation_Times.cpp"
+  },
+  {
     "problemId": "1811",
     "problemTitle": "Fix Names in a Table",
     "problemSlug": "fix-names-in-a-table",
@@ -2301,16 +2314,16 @@
     "path": "Medium/4395_Count_Good_Arrays.py"
   },
   {
-    "problemId": "4396",
-    "problemTitle": "Earliest Signal Activation Times",
-    "problemSlug": "earliest-signal-activation-times",
+    "problemId": "4437",
+    "problemTitle": "Minimum Cost to Make All Array Elements Equal",
+    "problemSlug": "minimum-cost-to-make-all-array-elements-equal",
     "difficulty": "Medium",
     "language": "C++",
     "extension": "cpp",
-    "runtime": "417 ms",
-    "memory": "418.5 MB",
-    "submissionId": "2227991601",
-    "timestamp": "1798618318",
-    "path": "Medium/4396_Earliest_Signal_Activation_Times.cpp"
+    "runtime": "125 ms",
+    "memory": "236.1 MB",
+    "submissionId": "2228025896",
+    "timestamp": "1798621564",
+    "path": "Medium/4437_Minimum_Cost_to_Make_All_Array_Elements_Equal.cpp"
   }
 ]
