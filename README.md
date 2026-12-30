@@ -1,6 +1,6 @@
 # LeetCode Solutions
 
-Total Solved: 173
+Total Solved: 174
 
 ## Easy
 
@@ -158,6 +158,7 @@ Total Solved: 173
 - Count Good Arrays ([C++](Medium/4395_Count_Good_Arrays.cpp), [Python](Medium/4395_Count_Good_Arrays.py))
 - Earliest Signal Activation Times ([C++](Medium/4396_Earliest_Signal_Activation_Times.cpp))
 - Number of Intersecting Interval Pairs II ([C++](Medium/4417_Number_of_Intersecting_Interval_Pairs_II.cpp))
+- Minimum Cost to Make All Array Elements Equal ([C++](Medium/4437_Minimum_Cost_to_Make_All_Array_Elements_Equal.cpp))
 - Longest Resilient Subarray I ([C++](Medium/4438_Longest_Resilient_Subarray_I.cpp))
 - Count Valid Substrings I ([C++](Medium/4467_Count_Valid_Substrings_I.cpp))
 - Count Valid Substrings II ([C++](Medium/4468_Count_Valid_Substrings_II.cpp))
@@ -189,7 +190,7 @@ Total Solved: 173
 | Difficulty | Count |
 |------------|--------|
 | Easy | 46 |
-| Medium | 112 |
+| Medium | 113 |
 | Hard | 15 |
 
 ---
