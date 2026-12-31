@@ -1,6 +1,6 @@
 # LeetCode Solutions
 
-Total Solved: 175
+Total Solved: 176
 
 ## Easy
 
@@ -20,6 +20,7 @@ Total Solved: 175
 - Find the Distance Value Between Two Arrays ([C++](Easy/1486_Find_the_Distance_Value_Between_Two_Arrays.cpp))
 - Maximum Nesting Depth of the Parentheses ([C++](Easy/1737_Maximum_Nesting_Depth_of_the_Parentheses.cpp))
 - Fix Names in a Table ([Pandas](Easy/1811_Fix_Names_in_a_Table.txt))
+- Find Center of Star Graph ([C++](Easy/1916_Find_Center_of_Star_Graph.cpp))
 - Replace All Digits with Characters ([C++](Easy/1954_Replace_All_Digits_with_Characters.cpp))
 - Check If String Is a Prefix of Array ([C++](Easy/2093_Check_If_String_Is_a_Prefix_of_Array.cpp))
 - Kth Distinct String in an Array ([C++](Easy/2163_Kth_Distinct_String_in_an_Array.cpp))
@@ -190,7 +191,7 @@ Total Solved: 175
 
 | Difficulty | Count |
 |------------|--------|
-| Easy | 46 |
+| Easy | 47 |
 | Medium | 114 |
 | Hard | 15 |
 
