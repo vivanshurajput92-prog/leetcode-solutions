@@ -1,6 +1,6 @@
 # LeetCode Solutions
 
-Total Solved: 177
+Total Solved: 178
 
 ## Easy
 
@@ -173,6 +173,7 @@ Total Solved: 177
 ## Hard
 
 - Median of Two Sorted Arrays ([C++](Hard/0004_Median_of_Two_Sorted_Arrays.cpp))
+- Merge k Sorted Lists ([C++](Hard/0023_Merge_k_Sorted_Lists.cpp))
 - Substring with Concatenation of All Words ([C++](Hard/0030_Substring_with_Concatenation_of_All_Words.cpp))
 - Longest Valid Parentheses ([C++](Hard/0032_Longest_Valid_Parentheses.cpp))
 - Distinct Subsequences ([C++](Hard/0115_Distinct_Subsequences.cpp))
@@ -194,7 +195,7 @@ Total Solved: 177
 |------------|--------|
 | Easy | 48 |
 | Medium | 114 |
-| Hard | 15 |
+| Hard | 16 |
 
 ---
 *README.md automatically updated by [LeetCelebrate](https://github.com/)*
