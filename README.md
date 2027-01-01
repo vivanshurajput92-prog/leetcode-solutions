@@ -1,6 +1,6 @@
 # LeetCode Solutions
 
-Total Solved: 176
+Total Solved: 177
 
 ## Easy
 
@@ -10,6 +10,7 @@ Total Solved: 176
 - Majority Element ([C++](Easy/0169_Majority_Element.cpp))
 - Contains Duplicate ([C++](Easy/0217_Contains_Duplicate.cpp))
 - Implement Stack using Queues ([C++](Easy/0225_Implement_Stack_using_Queues.cpp))
+- First Bad Version ([C++](Easy/0278_First_Bad_Version.cpp))
 - Find All Numbers Disappeared in an Array ([C++](Easy/0448_Find_All_Numbers_Disappeared_in_an_Array.cpp))
 - Next Greater Element I ([C++](Easy/0496_Next_Greater_Element_I.cpp))
 - Relative Ranks ([C++](Easy/0506_Relative_Ranks.cpp))
@@ -191,7 +192,7 @@ Total Solved: 176
 
 | Difficulty | Count |
 |------------|--------|
-| Easy | 47 |
+| Easy | 48 |
 | Medium | 114 |
 | Hard | 15 |
 
