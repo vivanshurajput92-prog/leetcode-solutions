@@ -2372,10 +2372,10 @@
     "difficulty": "Hard",
     "language": "C++",
     "extension": "cpp",
-    "runtime": "8 ms",
-    "memory": "20.6 MB",
-    "submissionId": "2229628041",
-    "timestamp": "1798821234",
+    "runtime": "11 ms",
+    "memory": "20.1 MB",
+    "submissionId": "2229633918",
+    "timestamp": "1798821639",
     "path": "Hard/0023_Merge_k_Sorted_Lists.cpp"
   }
 ]
