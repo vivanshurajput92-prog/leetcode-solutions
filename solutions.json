@@ -2288,6 +2288,19 @@
     "path": "Easy/1916_Find_Center_of_Star_Graph.cpp"
   },
   {
+    "problemId": "278",
+    "problemTitle": "First Bad Version",
+    "problemSlug": "first-bad-version",
+    "difficulty": "Easy",
+    "language": "C++",
+    "extension": "cpp",
+    "runtime": "2 ms",
+    "memory": "7.9 MB",
+    "submissionId": "2229339261",
+    "timestamp": "1798793850",
+    "path": "Easy/0278_First_Bad_Version.cpp"
+  },
+  {
     "problemId": "1811",
     "problemTitle": "Fix Names in a Table",
     "problemSlug": "fix-names-in-a-table",
@@ -2353,16 +2366,16 @@
     "path": "Medium/4395_Count_Good_Arrays.py"
   },
   {
-    "problemId": "278",
-    "problemTitle": "First Bad Version",
-    "problemSlug": "first-bad-version",
-    "difficulty": "Easy",
+    "problemId": "23",
+    "problemTitle": "Merge k Sorted Lists",
+    "problemSlug": "merge-k-sorted-lists",
+    "difficulty": "Hard",
     "language": "C++",
     "extension": "cpp",
-    "runtime": "2 ms",
-    "memory": "7.9 MB",
-    "submissionId": "2229339261",
-    "timestamp": "1798793850",
-    "path": "Easy/0278_First_Bad_Version.cpp"
+    "runtime": "8 ms",
+    "memory": "20.6 MB",
+    "submissionId": "2229628041",
+    "timestamp": "1798821234",
+    "path": "Hard/0023_Merge_k_Sorted_Lists.cpp"
   }
 ]
