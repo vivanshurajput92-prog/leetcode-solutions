@@ -3,8 +3,8 @@
  * Problem ID: 23
  * Difficulty: Hard
  * Language: C++
- * Runtime: 8 ms
- * Memory: 20.6 MB
+ * Runtime: 11 ms
+ * Memory: 20.1 MB
  * Synced From: LeetCode
  * Date: 2027-01-01
  */
@@ -19,18 +19,6 @@ public:
             if(lists[i] == nullptr) continue;
             int val = lists[i]->val;
             m.insert({val,{0,i}});
-        }
-
-        vector<int> length(k);
-
-        for(int i=0;i<k;i++){
-            ListNode *list = lists[i];
-            int ct = 0;
-            while(list){
-                list = list->next;
-                ct++;
-            }
-            length[i] = ct;
         }
 
         ListNode *ans = nullptr;
@@ -49,16 +37,14 @@ public:
                 temp->next = new ListNode(val);
                 temp = temp->next;
             }
-            j++;
-            if(j < length[i]){
-                ListNode *list = lists[i];
-                int idx = j;
-                while(j--){
-                    list = list->next;
-                }
-                int nxt_val = list->val;
-                m.insert({nxt_val,{idx,i}});
+            int idx = j + 1;
+            ListNode* list = lists[i];
+            while(j--){
+                list = list->next;
             }
+            if(list->next == nullptr) continue;
+            int nxt_val = list->next->val;
+            m.insert({nxt_val,{idx,i}});
         }
 
         return ans;
