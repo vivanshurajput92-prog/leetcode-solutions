@@ -2301,6 +2301,19 @@
     "path": "Easy/0278_First_Bad_Version.cpp"
   },
   {
+    "problemId": "23",
+    "problemTitle": "Merge k Sorted Lists",
+    "problemSlug": "merge-k-sorted-lists",
+    "difficulty": "Hard",
+    "language": "C++",
+    "extension": "cpp",
+    "runtime": "11 ms",
+    "memory": "20.1 MB",
+    "submissionId": "2229633918",
+    "timestamp": "1798821639",
+    "path": "Hard/0023_Merge_k_Sorted_Lists.cpp"
+  },
+  {
     "problemId": "1811",
     "problemTitle": "Fix Names in a Table",
     "problemSlug": "fix-names-in-a-table",
@@ -2366,16 +2379,16 @@
     "path": "Medium/4395_Count_Good_Arrays.py"
   },
   {
-    "problemId": "23",
-    "problemTitle": "Merge k Sorted Lists",
-    "problemSlug": "merge-k-sorted-lists",
-    "difficulty": "Hard",
+    "problemId": "1904",
+    "problemTitle": "Second Largest Digit in a String",
+    "problemSlug": "second-largest-digit-in-a-string",
+    "difficulty": "Easy",
     "language": "C++",
     "extension": "cpp",
-    "runtime": "11 ms",
-    "memory": "20.1 MB",
-    "submissionId": "2229633918",
-    "timestamp": "1798821639",
-    "path": "Hard/0023_Merge_k_Sorted_Lists.cpp"
+    "runtime": "1 ms",
+    "memory": "9.4 MB",
+    "submissionId": "2230064461",
+    "timestamp": "1798877148",
+    "path": "Easy/1904_Second_Largest_Digit_in_a_String.cpp"
   }
 ]
